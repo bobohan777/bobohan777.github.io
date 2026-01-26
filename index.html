@@ -5,11 +5,11 @@
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-271DKHNHWX"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-271DKHNHWX');
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-271DKHNHWX');
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -33,7 +33,7 @@
 </head>
 
 <body>
-    <div class="stars"></div>
+    <canvas id="neural-canvas"></canvas>
 
 
     <div class="container">
@@ -91,7 +91,6 @@
                 <span class="lang-badge">
                     <i class="fa-solid fa-book-open"></i> German (Learning)
                 </span>
-            </div>
         </section>
 
 
@@ -99,21 +98,28 @@
         <section>
             <h3 class="section-title">Experience</h3>
 
+
             <div class="timeline-item">
                 <div class="timeline-date">Jun 2024 - Present</div>
                 <div class="timeline-title">Cloud Platform Engineer</div>
                 <div class="timeline-subtitle">Trivyst (HumbleLab Pte.Ltd, Singapore)</div>
                 <ul class="responsibility-list">
-                    <li>Design, implement, and operate highly resilient cloud platform infrastructure on AWS, achieving
+                    <li>Design, implement, and operate highly resilient cloud platform infrastructure on AWS,
+                        achieving
                         99.99% uptime and cost-efficient scaling for global workloads.</li>
-                    <li>Deliver technical advisory and solution architecture guidance to clients, specializing in modern
-                        trunk-based development workflows, high-velocity CI/CD, and secure, scalable cloud designs.</li>
+                    <li>Deliver technical advisory and solution architecture guidance to clients, specializing in
+                        modern
+                        trunk-based development workflows, high-velocity CI/CD, and secure, scalable cloud designs.
+                    </li>
                     <li>Drive full Infrastructure as Code (IaC) adoption using Terraform and Ansible, enabling fully
                         automated, version-controlled environment provisioning and configuration management.</li>
-                    <li>Establish and enforce trunk-based CI/CD pipelines with GitHub Actions and self-hosted runners,
-                        implementing short-lived branches, mandatory code reviews, and automated testing for frequent,
+                    <li>Establish and enforce trunk-based CI/CD pipelines with GitHub Actions and self-hosted
+                        runners,
+                        implementing short-lived branches, mandatory code reviews, and automated testing for
+                        frequent,
                         zero-downtime releases.</li>
-                    <li>Containerize applications with Docker and standardize deployment processes across development,
+                    <li>Containerize applications with Docker and standardize deployment processes across
+                        development,
                         staging, and production environments.</li>
                     <li>Develop advanced automation and scripting solutions (Python, Bash, HCL) that eliminate
                         repetitive operational tasks and reduce manual workload by over 60%.</li>
@@ -129,13 +135,16 @@
                 <ul class="responsibility-list">
                     <li>Optimized AWS infrastructure, reducing operational costs by 20%, by implementing cost
                         optimization strategies and rightsizing resources.</li>
-                    <li>Enhanced system reliability, achieving 99.99% uptime, by automating configurations with Ansible
+                    <li>Enhanced system reliability, achieving 99.99% uptime, by automating configurations with
+                        Ansible
                         across Linux environments (RedHat, Ubuntu).</li>
-                    <li>Deployed containerized applications, improving scalability by 15%, using Docker and Terraform
+                    <li>Deployed containerized applications, improving scalability by 15%, using Docker and
+                        Terraform
                         for infrastructure-as-code.</li>
                     <li>Monitored performance with CloudWatch and New Relic, resolving 50+ incidents monthly through
                         proactive alerting.</li>
-                    <li>Managed Huawei Cloud infrastructure, supporting scalable solutions for client workloads.</li>
+                    <li>Managed Huawei Cloud infrastructure, supporting scalable solutions for client workloads.
+                    </li>
                 </ul>
             </div>
 
@@ -152,7 +161,8 @@
                         commissioning for new VAS systems.</li>
                     <li>Enhanced disaster recovery efficiency by 25%, configuring ZTE backup systems and managing DR
                         sites.</li>
-                    <li>Monitored system health using NetNumen U31 and Zabbix, ensuring uninterrupted service delivery.
+                    <li>Monitored system health using NetNumen U31 and Zabbix, ensuring uninterrupted service
+                        delivery.
                     </li>
                     <li>Supported database operations for Oracle, PostgreSQL, and Sybase, performing backup and
                         recovery. Led a 700+ server production environment, proactively identifying and resolving
@@ -166,10 +176,13 @@
                 <div class="timeline-subtitle">Huawei Technologies</div>
                 <ul class="responsibility-list">
                     <li>Achieved 99.95% uptime for NGBSS systems, ensuring reliable infrastructure operations.</li>
-                    <li>Improved incident resolution by 20%, handling 100+ tickets monthly using ITIL framework.</li>
+                    <li>Improved incident resolution by 20%, handling 100+ tickets monthly using ITIL framework.
+                    </li>
                     <li>Enhanced storage performance by 15% with OceanStor 9000, optimizing data management.</li>
-                    <li>Administered Linux (SUSE) and Windows Servers, supporting system stability and performance.</li>
-                    <li>Supported Oracle SQL databases, ensuring reliable data access for enterprise applications.</li>
+                    <li>Administered Linux (SUSE) and Windows Servers, supporting system stability and performance.
+                    </li>
+                    <li>Supported Oracle SQL databases, ensuring reliable data access for enterprise applications.
+                    </li>
                 </ul>
             </div>
             <div class="timeline-item">
@@ -177,259 +190,271 @@
                 <div class="timeline-title">Network & System Engineer (Early Career)</div>
                 <div class="timeline-subtitle">Net City, Cyber City, ACE Data Systems & COM</div>
                 <ul class="responsibility-list">
-                    <li>Increased internet uptime to 98%, managing WAN/LAN networks, by configuring load balancing at
+                    <li>Increased internet uptime to 98%, managing WAN/LAN networks, by configuring load balancing
+                        at
                         Net City.</li>
-                    <li>Supported secure operations, reducing hardware failures by 30%, through repairs and monitoring
+                    <li>Supported secure operations, reducing hardware failures by 30%, through repairs and
+                        monitoring
                         at Cyber City and COM/ACE.</li>
                 </ul>
             </div>
-        </section>
+    </div>
+    </section>
 
-        <!-- Skills -->
-        <section>
-            <h3 class="section-title" style="display: block; text-align: center;">Skills</h3>
+    <!-- Skills -->
+    <section>
+        <h3 class="section-title" style="display: block; text-align: center;">Skills</h3>
 
-            <div class="tech-stack">
-                <div class="tech-category">
-                    <h4>Cloud & Virtualization</h4>
-                    <div class="tags">
-                        <span>AWS</span>
-                        <span>GCP</span>
-                        <span>Huawei Cloud</span>
-                        <span>ZTE TECS</span>
-                        <span>VMware</span>
-                        <span>Kubernetes</span>
-                        <span>Docker</span>
-                        <span>AWS ECS</span>
-                        <span>AWS EKS</span>
-                    </div>
-                </div>
-
-                <div class="tech-category">
-                    <h4>DevOps & Automation</h4>
-                    <div class="tags">
-                        <span>Ansible</span>
-                        <span>Terraform</span>
-                        <span>Jenkins</span>
-                        <span>GitHub Actions</span>
-                        <span>GitLab CI</span>
-                        <span>CircleCI</span>
-                        <span>SonarQube</span>
-                        <span>Git</span>
-                    </div>
-                </div>
-
-                <div class="tech-category">
-                    <h4>Programming & Scripting</h4>
-                    <div class="tags">
-                        <span>Python</span>
-                        <span>Bash</span>
-                        <span>YAML</span>
-                        <span>JSON</span>
-                        <span>HCL</span>
-                    </div>
-                </div>
-
-                <div class="tech-category">
-                    <h4>Monitoring & Observability</h4>
-                    <div class="tags">
-                        <span>Prometheus</span>
-                        <span>Grafana</span>
-                        <span>Zabbix</span>
-                        <span>AWS CloudWatch</span>
-                        <span>Datadog</span>
-                        <span>New Relic</span>
-                        <span>ZTE NetNumen U31</span>
-                        <span>Uptime Robot</span>
-                        <span>Huawei I2000</span>
-                    </div>
-                </div>
-
-                <div class="tech-category">
-                    <h4>Databases</h4>
-                    <div class="tags">
-                        <span>Oracle SQL</span>
-                        <span>PostgreSQL</span>
-                        <span>MySQL</span>
-                        <span>MariaDB</span>
-                        <span>Sybase</span>
-                    </div>
-                </div>
-
-                <div class="tech-category">
-                    <h4>Infrastructure & Network</h4>
-                    <div class="tags">
-                        <span>Linux (RedHat/Ubuntu/CentOS/SUSE/CGSL)</span>
-                        <span>Windows Server</span>
-                        <span>Active Directory</span>
-                        <span>IAM</span>
-                        <span>TCP Dump</span>
-                        <span>Load Balancing</span>
-                        <span>Brocade SW300</span>
-                        <span>ATAC Blade</span>
-                        <span>ZTE ZXCloud E9000</span>
-                        <span>R5300 G4/G4X</span>
-                    </div>
-                </div>
-
-                <div class="tech-category">
-                    <h4>AI-Assisted Cloud Operations</h4>
-                    <div class="tags">
-                        <span>Model Context Protocol (MCP)</span>
-                        <span>Autonomous Agents</span>
-                        <span>n8n Workflow Automation</span>
-                        <span>LLM Integration</span>
-                        <span>Prompt Engineering</span>
-                        <span>Self-Healing Infrastructure</span>
-                        <span>Agentic Workflows</span>
-                    </div>
-                </div>
-
-                <div class="tech-category">
-                    <h4>IT Management & Methodologies</h4>
-                    <div class="tags">
-                        <span>ITSM</span>
-                        <span>ITIL</span>
-                        <span>Agile</span>
-                        <span>Problem-Solving</span>
-                        <span>Time Management</span>
-                        <span>Collaboration</span>
-                    </div>
+        <div class="tech-stack">
+            <div class="tech-category">
+                <h4>Cloud & Virtualization</h4>
+                <div class="tags">
+                    <span>AWS</span>
+                    <span>GCP</span>
+                    <span>Huawei Cloud</span>
+                    <span>ZTE TECS</span>
+                    <span>VMware</span>
+                    <span>Kubernetes</span>
+                    <span>Docker</span>
+                    <span>AWS ECS</span>
+                    <span>AWS EKS</span>
                 </div>
             </div>
-        </section>
 
-        <!-- Projects -->
-        <section>
-            <h3 class="section-title">Projects</h3>
-            <div class="projects-grid">
-                <a href="https://sideways-quesadilla-2e7.notion.site/autonomous-AWS-SysAdmin-Agent-AI-MCP-2f498079e42f80a4b9fdec93f3338893?source=copy_link"
-                    target="_blank" class="project-card">
-                    <div class="project-title"><i class="fa-solid fa-robot"></i> Autonomous AWS SysAdmin Agent (AI/MCP)</div>
-                    <p class="project-desc">Designed a secure "Agentic" control plane using AWS Fargate, Terraform, and Model Context Protocol (MCP). Built headless AI agent for autonomous server diagnostics and remediation.</p>
-                </a>
-                <a href="https://sideways-quesadilla-2e7.notion.site/High-Availability-Web-App-on-AWS-ECS-Terraform-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
-                    target="_blank" class="project-card">
-                    <div class="project-title"><i class="fa-solid fa-cloud"></i> High-Availability Web App on AWS ECS</div>
-                    <p class="project-desc">Provisioned resilient infrastructure using Terraform, deploying Dockerized app on AWS ECS Fargate with ALB, strict IAM policies, and automated GitHub Actions pipeline.</p>
-                </a>
-                <a href="https://sideways-quesadilla-2e7.notion.site/AWS-Cost-Saver-Bot-The-Waste-Hunter-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
-                    target="_blank" class="project-card">
-                    <div class="project-title"><i class="fa-solid fa-dollar-sign"></i> AWS Cost Saver Bot</div>
-                    <p class="project-desc">Developed serverless bot using Python (boto3) and Lambda to analyze daily AWS spend, detect anomalies, and send real-time cost reports via SNS and Telegram API.</p>
-                </a>
-                <a href="https://sideways-quesadilla-2e7.notion.site/Production-Grade-EKS-Cluster-Architecture-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
-                    target="_blank" class="project-card">
-                    <div class="project-title"><i class="fa-solid fa-dharmachakra"></i> Production-Grade EKS Cluster</div>
-                    <p class="project-desc">Architected highly available Kubernetes cluster on AWS EKS using Terraform, with VPC networking, IAM security, automated pipelines, and OIDC providers for secure pod identity.</p>
-                </a>
-                <a href="https://github.com/bobohan777/Frontend-ToDo-App_Slack-Alerts-for-S3-Bucket-Changes"
-                    target="_blank" class="project-card">
-                    <div class="project-title"><i class="fa-brands fa-github"></i> Frontend ToDo App & Slack Alerts
-                    </div>
-                    <p class="project-desc">Deploying a frontend Todo application using AWS CloudFront and S3, with
-                        real-time Slack alerts for bucket changes.</p>
-                </a>
-                <a href="https://github.com/bobohan777/Setup-WordPress-on-EC2.git" target="_blank" class="project-card">
-                    <div class="project-title"><i class="fa-brands fa-github"></i> WordPress on EC2</div>
-                    <p class="project-desc">Deployed a WordPress site on AWS EC2 with automated setup.</p>
-                </a>
-                <a href="https://github.com/bobohan777/Create-Continuous-Delivery-Pipeline.git" target="_blank"
-                    class="project-card">
-                    <div class="project-title"><i class="fa-brands fa-github"></i> CI/CD Pipeline</div>
-                    <p class="project-desc">Implemented a CI/CD pipeline using GitHub Actions and AWS.</p>
-                </a>
+            <div class="tech-category">
+                <h4>DevOps & Automation</h4>
+                <div class="tags">
+                    <span>Ansible</span>
+                    <span>Terraform</span>
+                    <span>Jenkins</span>
+                    <span>GitHub Actions</span>
+                    <span>GitLab CI</span>
+                    <span>CircleCI</span>
+                    <span>SonarQube</span>
+                    <span>Git</span>
+                </div>
             </div>
-        </section>
 
-        <!-- Certifications & Badges -->
-        <section>
-            <h3 class="section-title">Certifications & Badges</h3>
-            <div class="badges-list">
-                <a href="https://www.credly.com/badges/03fb83b4-a9bb-4b6f-be5e-465e3edf1c02" target="_blank"
-                    class="badge-item">
-                    <img src="img/saa.png" alt="AWS Certified" loading="lazy">
-                    AWS Solution Architect Associate
-                </a>
-                <a href="https://learn.microsoft.com/api/credentials/share/en-us/BoBoHan-5176/9D735C7A7C4616E2?sharingId"
-                    target="_blank" class="badge-item">
-                    <img src="img/sc-200.png" alt="Microsoft Certified" loading="lazy">
-                    Microsoft Security Operations Analyst
-                </a>
-                <a href="https://www.credly.com/badges/f5706eeb-5085-489d-ba36-c2495076cd00" target="_blank"
-                    class="badge-item">
-                    <img src="img/ghf.png" alt="GitHub Certified" loading="lazy">
-                    GitHub Foundations
-                </a>
-                <a href="https://www.credly.com/badges/78e5d283-f030-4706-afca-048042d92239/linked_in_profile" target="_blank"
-                    class="badge-item">
-                    <img src="img/ds.png" alt="Docker Essentials" loading="lazy">
-                    Docker Essentials
-                </a>
-                <a href="https://www.skillfront.com/Badges/23769569287879" target="_blank"
-                    class="badge-item">
-                    <img src="img/isa_skillfront.png" alt="ISO 27001" loading="lazy">
-                    ISO/IEC 27001 Information Security
-                </a>
-                <a href="https://www.credly.com/badges/44fda99d-97e0-4d75-b62f-79af33dc582b/linked_in_profile" target="_blank"
-                    class="badge-item">
-                    <img src="img/k8s_fundamentals.png" alt="Kubernetes" loading="lazy">
-                    Kubernetes Fundamentals (LFS258)
-                </a>
-                <a href="https://engineer.kodekloud.com/certificate-verification/1fa842dd-4855-4b6c-94ee-01e6e6154f25" target="_blank"
-                    class="badge-item">
-                    <img src="img/100_devops.jpeg" alt="KodeKloud" loading="lazy">
-                    100 Days of DevOps (Level 1)
-                </a>
-                <a href="https://engineer.kodekloud.com/certificate-verification/26eee3c1-817c-4408-87bd-b44f546d366f" target="_blank"
-                    class="badge-item">
-                    <img src="img/kodekloud-docker.png" alt="KodeKloud Docker" loading="lazy">
-                    KodeKloud Docker (Level 1)
-                </a>
-                <a href="https://engineer.kodekloud.com/certificate-verification/95ffdf94-0e62-46b3-b3b6-529361fff586" target="_blank"
-                    class="badge-item">
-                    <img src="img/kodekloud-ansible.png" alt="KodeKloud Ansible" loading="lazy">
-                    KodeKloud Ansible (Level 1)
-                </a>
-                <a href="https://www.credly.com/badges/3da0850e-69c1-4c43-969c-84e853dc760f/linked_in_profile" target="_blank"
-                    class="badge-item">
-                    <img src="img/cybersecurity.png" alt="Cybersecurity" loading="lazy">
-                    Cybersecurity Essentials (LFC108)
-                </a>
-                <a href="https://www.credly.com/badges/17815586-6fd0-4946-addd-3886fb50d069" target="_blank"
-                    class="badge-item">
-                    <img src="img/scna.png" alt="KEDA" loading="lazy">
-                    Scaling Cloud Native Applications
-                </a>
-                <a href="https://www.credly.com/badges/63108f53-55d9-424e-b134-520d7c746cb9" target="_blank"
-                    class="badge-item">
-                    <img src="img/gitops.png" alt="GitOps" loading="lazy">
-                    Introduction to GitOps
-                </a>
-                <a href="https://www.credly.com/badges/23acabd3-6e97-446f-8c9f-7711f3f37957" target="_blank"
-                    class="badge-item">
-                    <img src="img/zt.png" alt="Zero Trust" loading="lazy">
-                    Introduction to Zero Trust
-                </a>
+            <div class="tech-category">
+                <h4>Programming & Scripting</h4>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Bash</span>
+                    <span>YAML</span>
+                    <span>JSON</span>
+                    <span>HCL</span>
+                </div>
             </div>
-        </section>
 
-        <!-- Education -->
-        <section>
-            <h3 class="section-title">Education</h3>
-            <div class="timeline-item">
-                <div class="timeline-date">2010 - 2012</div>
-                <div class="timeline-title">Dip in Network Engineering</div>
+            <div class="tech-category">
+                <h4>Monitoring & Observability</h4>
+                <div class="tags">
+                    <span>Prometheus</span>
+                    <span>Grafana</span>
+                    <span>Zabbix</span>
+                    <span>AWS CloudWatch</span>
+                    <span>Datadog</span>
+                    <span>New Relic</span>
+                    <span>ZTE NetNumen U31</span>
+                    <span>Uptime Robot</span>
+                    <span>Huawei I2000</span>
+                </div>
             </div>
-            <div class="timeline-item">
-                <div class="timeline-date">2006 - 2008</div>
-                <div class="timeline-title">B.Sc (Zoology)</div>
-            </div>
-        </section>
 
-        <footer>
-            <p>&copy; 2026 Bo Bo Han. All rights reserved.</p>
-        </footer>
+            <div class="tech-category">
+                <h4>Databases</h4>
+                <div class="tags">
+                    <span>Oracle SQL</span>
+                    <span>PostgreSQL</span>
+                    <span>MySQL</span>
+                    <span>MariaDB</span>
+                    <span>Sybase</span>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h4>Infrastructure & Network</h4>
+                <div class="tags">
+                    <span>Linux (RedHat/Ubuntu/CentOS/SUSE/CGSL)</span>
+                    <span>Windows Server</span>
+                    <span>Active Directory</span>
+                    <span>IAM</span>
+                    <span>TCP Dump</span>
+                    <span>Load Balancing</span>
+                    <span>Brocade SW300</span>
+                    <span>ATAC Blade</span>
+                    <span>ZTE ZXCloud E9000</span>
+                    <span>R5300 G4/G4X</span>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h4>AI-Assisted Cloud Operations</h4>
+                <div class="tags">
+                    <span>Model Context Protocol (MCP)</span>
+                    <span>Autonomous Agents</span>
+                    <span>n8n Workflow Automation</span>
+                    <span>LLM Integration</span>
+                    <span>Prompt Engineering</span>
+                    <span>Self-Healing Infrastructure</span>
+                    <span>Agentic Workflows</span>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h4>IT Management & Methodologies</h4>
+                <div class="tags">
+                    <span>ITSM</span>
+                    <span>ITIL</span>
+                    <span>Agile</span>
+                    <span>Problem-Solving</span>
+                    <span>Time Management</span>
+                    <span>Collaboration</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+        <h3 class="section-title">Projects</h3>
+        <div class="projects-grid">
+            <a href="https://sideways-quesadilla-2e7.notion.site/autonomous-AWS-SysAdmin-Agent-AI-MCP-2f498079e42f80a4b9fdec93f3338893?source=copy_link"
+                target="_blank" class="project-card">
+                <div class="project-title"><i class="fa-solid fa-robot"></i> Autonomous AWS SysAdmin Agent (AI/MCP)
+                </div>
+                <p class="project-desc">Designed a secure "Agentic" control plane using AWS Fargate, Terraform, and
+                    Model Context Protocol (MCP). Built headless AI agent for autonomous server diagnostics and
+                    remediation.</p>
+            </a>
+            <a href="https://sideways-quesadilla-2e7.notion.site/High-Availability-Web-App-on-AWS-ECS-Terraform-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
+                target="_blank" class="project-card">
+                <div class="project-title"><i class="fa-solid fa-cloud"></i> High-Availability Web App on AWS ECS
+                </div>
+                <p class="project-desc">Provisioned resilient infrastructure using Terraform, deploying Dockerized
+                    app on AWS ECS Fargate with ALB, strict IAM policies, and automated GitHub Actions pipeline.</p>
+            </a>
+            <a href="https://sideways-quesadilla-2e7.notion.site/AWS-Cost-Saver-Bot-The-Waste-Hunter-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
+                target="_blank" class="project-card">
+                <div class="project-title"><i class="fa-solid fa-dollar-sign"></i> AWS Cost Saver Bot</div>
+                <p class="project-desc">Developed serverless bot using Python (boto3) and Lambda to analyze daily
+                    AWS spend, detect anomalies, and send real-time cost reports via SNS and Telegram API.</p>
+            </a>
+            <a href="https://sideways-quesadilla-2e7.notion.site/Production-Grade-EKS-Cluster-Architecture-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
+                target="_blank" class="project-card">
+                <div class="project-title"><i class="fa-solid fa-dharmachakra"></i> Production-Grade EKS Cluster
+                </div>
+                <p class="project-desc">Architected highly available Kubernetes cluster on AWS EKS using Terraform,
+                    with VPC networking, IAM security, automated pipelines, and OIDC providers for secure pod
+                    identity.</p>
+            </a>
+            <a href="https://github.com/bobohan777/Frontend-ToDo-App_Slack-Alerts-for-S3-Bucket-Changes" target="_blank"
+                class="project-card">
+                <div class="project-title"><i class="fa-brands fa-github"></i> Frontend ToDo App & Slack Alerts
+                </div>
+                <p class="project-desc">Deploying a frontend Todo application using AWS CloudFront and S3, with
+                    real-time Slack alerts for bucket changes.</p>
+            </a>
+            <a href="https://github.com/bobohan777/Setup-WordPress-on-EC2.git" target="_blank" class="project-card">
+                <div class="project-title"><i class="fa-brands fa-github"></i> WordPress on EC2</div>
+                <p class="project-desc">Deployed a WordPress site on AWS EC2 with automated setup.</p>
+            </a>
+            <a href="https://github.com/bobohan777/Create-Continuous-Delivery-Pipeline.git" target="_blank"
+                class="project-card">
+                <div class="project-title"><i class="fa-brands fa-github"></i> CI/CD Pipeline</div>
+                <p class="project-desc">Implemented a CI/CD pipeline using GitHub Actions and AWS.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Certifications & Badges -->
+    <section>
+        <h3 class="section-title">Certifications & Badges</h3>
+        <div class="badges-list">
+            <a href="https://www.credly.com/badges/03fb83b4-a9bb-4b6f-be5e-465e3edf1c02" target="_blank"
+                class="badge-item">
+                <img src="img/saa.png" alt="AWS Certified" loading="lazy">
+                AWS Solution Architect Associate
+            </a>
+            <a href="https://learn.microsoft.com/api/credentials/share/en-us/BoBoHan-5176/9D735C7A7C4616E2?sharingId"
+                target="_blank" class="badge-item">
+                <img src="img/sc-200.png" alt="Microsoft Certified" loading="lazy">
+                Microsoft Security Operations Analyst
+            </a>
+            <a href="https://www.credly.com/badges/f5706eeb-5085-489d-ba36-c2495076cd00" target="_blank"
+                class="badge-item">
+                <img src="img/ghf.png" alt="GitHub Certified" loading="lazy">
+                GitHub Foundations
+            </a>
+            <a href="https://www.credly.com/badges/78e5d283-f030-4706-afca-048042d92239/linked_in_profile"
+                target="_blank" class="badge-item">
+                <img src="img/ds.png" alt="Docker Essentials" loading="lazy">
+                Docker Essentials
+            </a>
+            <a href="https://www.skillfront.com/Badges/23769569287879" target="_blank" class="badge-item">
+                <img src="img/isa_skillfront.png" alt="ISO 27001" loading="lazy">
+                ISO/IEC 27001 Information Security
+            </a>
+            <a href="https://www.credly.com/badges/44fda99d-97e0-4d75-b62f-79af33dc582b/linked_in_profile"
+                target="_blank" class="badge-item">
+                <img src="img/k8s_fundamentals.png" alt="Kubernetes" loading="lazy">
+                Kubernetes Fundamentals (LFS258)
+            </a>
+            <a href="https://engineer.kodekloud.com/certificate-verification/1fa842dd-4855-4b6c-94ee-01e6e6154f25"
+                target="_blank" class="badge-item">
+                <img src="img/100_devops.jpeg" alt="KodeKloud" loading="lazy">
+                100 Days of DevOps (Level 1)
+            </a>
+            <a href="https://engineer.kodekloud.com/certificate-verification/26eee3c1-817c-4408-87bd-b44f546d366f"
+                target="_blank" class="badge-item">
+                <img src="img/kodekloud-docker.png" alt="KodeKloud Docker" loading="lazy">
+                KodeKloud Docker (Level 1)
+            </a>
+            <a href="https://engineer.kodekloud.com/certificate-verification/95ffdf94-0e62-46b3-b3b6-529361fff586"
+                target="_blank" class="badge-item">
+                <img src="img/kodekloud-ansible.png" alt="KodeKloud Ansible" loading="lazy">
+                KodeKloud Ansible (Level 1)
+            </a>
+            <a href="https://www.credly.com/badges/3da0850e-69c1-4c43-969c-84e853dc760f/linked_in_profile"
+                target="_blank" class="badge-item">
+                <img src="img/cybersecurity.png" alt="Cybersecurity" loading="lazy">
+                Cybersecurity Essentials (LFC108)
+            </a>
+            <a href="https://www.credly.com/badges/17815586-6fd0-4946-addd-3886fb50d069" target="_blank"
+                class="badge-item">
+                <img src="img/scna.png" alt="KEDA" loading="lazy">
+                Scaling Cloud Native Applications
+            </a>
+            <a href="https://www.credly.com/badges/63108f53-55d9-424e-b134-520d7c746cb9" target="_blank"
+                class="badge-item">
+                <img src="img/gitops.png" alt="GitOps" loading="lazy">
+                Introduction to GitOps
+            </a>
+            <a href="https://www.credly.com/badges/23acabd3-6e97-446f-8c9f-7711f3f37957" target="_blank"
+                class="badge-item">
+                <img src="img/zt.png" alt="Zero Trust" loading="lazy">
+                Introduction to Zero Trust
+            </a>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section>
+        <h3 class="section-title">Education</h3>
+        <div class="timeline-item">
+            <div class="timeline-date">2010 - 2012</div>
+            <div class="timeline-title">Dip in Network Engineering</div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-date">2006 - 2008</div>
+            <div class="timeline-title">B.Sc (Zoology)</div>
+        </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bo Bo Han. All rights reserved.</p>
+    </footer>
     </div>
     <!-- Hacker Terminal -->
     <div id="terminal-container" class="minimized">
@@ -451,6 +476,8 @@
 
     <script src="js/script.js"></script>
     <script src="js/terminal.js"></script>
+    <script src="js/holographic-cards.js"></script>
+    <script src="js/neural-network.js"></script>
 </body>
 
 </html>
