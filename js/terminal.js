@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Agent Knowledge Base (Regex Patterns)
     const knowledgeBase = [
         {
-            pattern: /who\s*(are|is)\s*(you|bobo|he)/i,
+            pattern: /(who\s*(are|is)\s*(you|bobo|he))|whoami/i,
             response: "I am Bo Bo Han (Agent-001), a Cloud & System Engineer specializing in autonomous infrastructure, AWS, and Kubernetes. My core function is building resilient, self-healing platforms."
         },
         {
@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             pattern: /social|linkedin|github/i,
-            response: "<a href='https://www.linkedin.com/in/bbhan/' target='_blank'>[LINKEDIN]</a> | <a href='https://github.com/bobohan777' target='_blank'>[GITHUB]</a>"
+            response: "<a href='https://www.linkedin.com/in/bbhan/' target='_blank'>[LINKEDIN]</a> | <a href='https://github.com/bobohan777' target='_blank'>[GITHUB]</a> | <a href='https://medium.com/@bobohan1989' target='_blank'>[MEDIUM]</a>"
         },
         {
             pattern: /help|menu|commands/i,
@@ -54,16 +54,33 @@ document.addEventListener('DOMContentLoaded', () => {
         "Analysis complete: Infrastructure optimization at 94%."
     ];
 
-    // Toggle Terminal
-    toggleBtn.addEventListener('click', () => {
+    // Toggle Terminal Logic
+    function toggleTerminal() {
         terminal.classList.toggle('minimized');
         if (!terminal.classList.contains('minimized')) {
             inputField.focus();
+            scrollToBottom();
         }
-    });
+    }
 
+    // Toggle on header click
+    const terminalHeader = document.getElementById('terminal-header');
+    if (terminalHeader) {
+        terminalHeader.addEventListener('click', toggleTerminal);
+    }
+
+    // Toggle button click (prevents double toggle from bubbling)
+    if (toggleBtn) {
+        toggleBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleTerminal();
+        });
+    }
+
+    // Close button click (prevents toggle from bubbling)
     if (closeBtn) {
-        closeBtn.addEventListener('click', () => {
+        closeBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
             terminal.style.display = 'none';
         });
     }
