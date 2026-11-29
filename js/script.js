@@ -1,58 +1,124 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Theme Toggle Logic
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const themeIcon = themeToggleBtn.querySelector('i');
-    const body = document.body;
+    // 1. Responsive Site Navigation (inline wide vs popover collapsed)
+    const header = document.getElementById('site-header');
+    const inner = header?.querySelector('.header-inner');
+    const siteMenu = document.getElementById('site-menu');
+    let lastMeasuredWidth = 0;
 
-    // Check for saved theme
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme === 'light') {
-        body.classList.add('light-mode');
-        themeIcon.classList.remove('fa-moon');
-        themeIcon.classList.add('fa-sun');
-    }
+    function updateNavLayout() {
+        if (!header || !inner || !siteMenu) return;
+        const wasOpen = siteMenu.matches(':popover-open');
+        const wasWide = header.classList.contains('is-wide');
+        const currentWidth = header.getBoundingClientRect().width;
 
-    themeToggleBtn.addEventListener('click', () => {
-        body.classList.toggle('light-mode');
-        const isLight = body.classList.contains('light-mode');
-        
-        // Update Icon
-        if (isLight) {
-            themeIcon.classList.remove('fa-moon');
-            themeIcon.classList.add('fa-sun');
-            localStorage.setItem('theme', 'light');
-        } else {
-            themeIcon.classList.remove('fa-sun');
-            themeIcon.classList.add('fa-moon');
-            localStorage.setItem('theme', 'dark');
+        if (!wasWide && currentWidth <= lastMeasuredWidth && lastMeasuredWidth > 0) {
+            return;
         }
-    });
+        lastMeasuredWidth = currentWidth;
 
-    // Mobile Menu Logic
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const navLinks = document.querySelector('.nav-links');
+        header.classList.add('is-measuring');
+        header.classList.add('is-wide');
+        siteMenu.removeAttribute('popover');
 
-    if (mobileMenuBtn) {
-        mobileMenuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            const icon = mobileMenuBtn.querySelector('i');
-            if (navLinks.classList.contains('active')) {
-                icon.classList.remove('fa-bars');
-                icon.classList.add('fa-xmark');
-            } else {
-                icon.classList.remove('fa-xmark');
-                icon.classList.add('fa-bars');
+        const fitsWide = inner.scrollWidth <= inner.clientWidth;
+
+        if (fitsWide) {
+            header.classList.add('is-wide');
+            siteMenu.removeAttribute('popover');
+        } else {
+            header.classList.remove('is-wide');
+            siteMenu.setAttribute('popover', 'auto');
+            if (wasOpen && typeof siteMenu.showPopover === 'function') {
+                try {
+                    siteMenu.showPopover();
+                } catch {
+                    // Ignore if already open or unsupported
+                }
             }
+        }
+
+        requestAnimationFrame(() => {
+            header.classList.remove('is-measuring');
         });
     }
 
-    // Close mobile menu when clicking a link
-    document.querySelectorAll('.nav-link').forEach(link => {
-        link.addEventListener('click', () => {
-            navLinks.classList.remove('active');
-            const icon = mobileMenuBtn.querySelector('i');
-            icon.classList.remove('fa-xmark');
-            icon.classList.add('fa-bars');
+    if (header && inner && siteMenu) {
+        updateNavLayout();
+        if (typeof ResizeObserver !== 'undefined') {
+            const ro = new ResizeObserver(updateNavLayout);
+            ro.observe(header);
+            ro.observe(siteMenu);
+        } else {
+            window.addEventListener('resize', updateNavLayout);
+        }
+
+        siteMenu.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+                if (!header.classList.contains('is-wide') && typeof siteMenu.hidePopover === 'function') {
+                    try {
+                        siteMenu.hidePopover();
+                    } catch {
+                        // Ignore when not open
+                    }
+                }
+            });
+        });
+    }
+
+    // 2. Project Category Filter Bar
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectItems = document.querySelectorAll('[data-category]');
+
+    filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const selected = btn.dataset.filter || 'all';
+
+            filterButtons.forEach((other) => {
+                other.setAttribute('aria-pressed', other === btn ? 'true' : 'false');
+            });
+
+            projectItems.forEach((item) => {
+                const categories = (item.dataset.category || '').split(/\s+/);
+                const visible = selected === 'all' || categories.includes(selected);
+                item.hidden = !visible;
+                if (visible) {
+                    item.classList.add('is-visible');
+                }
+            });
         });
     });
+
+    // 3. Scroll Reveal Observer (respects prefers-reduced-motion via CSS)
+    const revealTargets = document.querySelectorAll('.reveal-target');
+    if (revealTargets.length > 0 && typeof IntersectionObserver !== 'undefined') {
+        const observer = new IntersectionObserver(
+            (entries, obs) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+        );
+
+        revealTargets.forEach((el) => observer.observe(el));
+    } else {
+        revealTargets.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // 4. Floating Back-to-Top Button
+    const backToTop = document.getElementById('back-to-top');
+    if (backToTop) {
+        const toggleBackToTop = () => {
+            backToTop.classList.toggle('is-visible', window.scrollY > 400);
+        };
+        window.addEventListener('scroll', toggleBackToTop, { passive: true });
+        toggleBackToTop();
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
 });

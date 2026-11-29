@@ -8,503 +8,1154 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'G-271DKHNHWX');
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bo Bo Han - Cloud & System Engineer</title>
-    <meta name="description" content="Cloud & System Engineer portfolio of Bo Bo Han.">
+    <title>Bo Bo Han — Cloud &amp; Senior System Engineer</title>
+    <meta name="description"
+        content="Cloud &amp; Senior System Engineer portfolio of Bo Bo Han — Linux infrastructure, AWS, containerization, automation, and system reliability.">
 
-    <link rel="icon" href="favicon.ico" />
-    <link rel="apple-touch-icon" href="logo192.png" />
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="logo192.png">
 
-    <!-- Fonts -->
+    <!-- Fonts: Inter & Geist Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet">
-
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/modern-style.css">
 </head>
 
-<body>
-    <canvas id="neural-canvas"></canvas>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
 
+    <!-- Sticky Pill Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <a class="site-logo" href="#top">
+                <span class="brand-mark" aria-hidden="true">BH</span>
+                <span>BO BO HAN</span>
+            </a>
 
-    <div class="container">
-        <!-- Header -->
-        <header>
-            <img src="img/aboutme.png" alt="Bo Bo Han" class="profile-img" loading="lazy">
-            <div class="header-content">
-                <h1>Bo Bo Han</h1>
-                <h2>Cloud & System Engineer</h2>
-                <p style="margin-bottom: 1rem; color: #4b5563;">
-                    1x AWS Certified | 1x Microsoft Security Certified | 1x Github Certified | Managed Service
-                </p>
-                <div class="contact-info">
-                    <a href="mailto:bobohan1989@gmail.com" class="contact-item">
-                        <i class="fa-solid fa-envelope"></i> bobohan1989@gmail.com
-                    </a>
-                    <a href="https://www.linkedin.com/in/bbhan/" target="_blank" class="contact-item">
-                        <i class="fa-brands fa-linkedin"></i> linkedin.com/in/bbhan
-                    </a>
-                    <a href="https://medium.com/@bobohan1989" target="_blank" class="contact-item">
-                        <i class="fa-brands fa-medium"></i> @bobohan1989
-                    </a>
+            <div class="header-actions">
+                <nav class="site-nav" aria-label="Primary">
+                    <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle"
+                        aria-controls="site-menu" aria-label="Toggle navigation">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                            <line x1="4" y1="7" x2="20" y2="7"></line>
+                            <line x1="4" y1="12" x2="20" y2="12"></line>
+                            <line x1="4" y1="17" x2="20" y2="17"></line>
+                        </svg>
+                    </button>
+
+                    <ul id="site-menu" class="site-menu" popover="auto">
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#certifications">Credentials</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </nav>
+
+                <a class="nav-cta" href="#contact">
+                    Get in touch <span aria-hidden="true">&#8599;</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- 1. Hero Stage -->
+        <section class="shell hero-stage" aria-labelledby="page-title">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">+ CLOUD &amp; INFRASTRUCTURE PORTFOLIO &middot; BO BO HAN</p>
+                    <p class="hero-role">CLOUD &amp; SENIOR SYSTEM ENGINEER</p>
+                    <h1 class="hero-title" id="page-title">Hi, I'm Bo.</h1>
+                    <p class="hero-summary">
+                        Site Reliability and Senior System Engineer with 10+ years of experience managing large-scale
+                        Linux
+                        infrastructure and cloud platforms. Experience includes operating 700+ servers, supporting AWS
+                        and hybrid environments, and improving reliability through automation and monitoring.
+                    </p>
+                    <div class="accent-rule" aria-hidden="true"></div>
+                    <p class="hero-principle">
+                        Linux &amp; Cloud Infrastructure &middot; AWS &middot; Automation &middot; System Reliability
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#work">
+                            VIEW FEATURED WORK <span aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="btn btn-secondary" href="resume.html">
+                            REQUEST FULL CV <span aria-hidden="true">&#8599;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-visual-bg" aria-hidden="true"></div>
+                    <div class="hero-hud-top">
+                        <span>SYS.ROLE // <span class="hero-hud-accent">CLOUD &amp; LINUX</span></span>
+                        <span>INFRA // <span class="hero-hud-accent">700+ SERVERS</span></span>
+                    </div>
+                    <div class="hero-artwork-frame" aria-hidden="true">
+                        <svg class="hero-artwork-svg" viewBox="0 0 420 340" fill="none">
+                            <!-- Subtle vertical accent bars -->
+                            <rect x="66" y="42" width="16" height="248" rx="8" fill="var(--color-accent)"
+                                fill-opacity="0.06">
+                            </rect>
+                            <rect x="194" y="24" width="20" height="288" rx="10" fill="var(--color-accent)"
+                                fill-opacity="0.09">
+                            </rect>
+                            <rect x="330" y="54" width="16" height="224" rx="8" fill="var(--color-accent)"
+                                fill-opacity="0.06">
+                            </rect>
+
+                            <!-- Wireframe Infrastructure Lattice -->
+                            <g stroke="var(--color-border)" stroke-width="1">
+                                <polygon points="210,36 336,102 210,168 84,102"></polygon>
+                                <polygon points="84,102 210,168 210,294 84,228"></polygon>
+                                <polygon points="336,102 210,168 210,294 336,228"></polygon>
+                                <line x1="147" y1="69" x2="147" y2="261"></line>
+                                <line x1="273" y1="69" x2="273" y2="261"></line>
+                                <line x1="84" y1="165" x2="210" y2="231"></line>
+                                <line x1="336" y1="165" x2="210" y2="231"></line>
+                            </g>
+
+                            <!-- Stippled / Active Cloud Control Plane Core -->
+                            <g stroke="var(--color-accent)" stroke-width="1.3" stroke-dasharray="3 5">
+                                <polygon points="210,74 282,112 210,150 138,112"></polygon>
+                                <polygon points="138,112 210,150 210,242 138,204"></polygon>
+                                <polygon points="282,112 210,150 210,242 282,204"></polygon>
+                            </g>
+
+                            <!-- Glowing Cluster Nodes -->
+                            <g fill="var(--color-ink)">
+                                <circle cx="210" cy="36" r="2.5"></circle>
+                                <circle cx="84" cy="102" r="2.5"></circle>
+                                <circle cx="336" cy="102" r="2.5"></circle>
+                                <circle cx="84" cy="228" r="2.5"></circle>
+                                <circle cx="336" cy="228" r="2.5"></circle>
+                                <circle cx="210" cy="294" r="2.5"></circle>
+                            </g>
+                            <g fill="var(--color-accent)">
+                                <circle cx="210" cy="74" r="3.5"></circle>
+                                <circle cx="138" cy="112" r="3"></circle>
+                                <circle cx="282" cy="112" r="3"></circle>
+                                <circle cx="210" cy="150" r="4"></circle>
+                                <circle cx="138" cy="204" r="3"></circle>
+                                <circle cx="282" cy="204" r="3"></circle>
+                                <circle cx="210" cy="242" r="3.5"></circle>
+                            </g>
+
+                            <!-- Mono Telemetry Markers -->
+                            <text x="20" y="30" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                                font-size="10">MESH
+                                // MULTI-AZ</text>
+                            <text x="20" y="322" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                                font-size="10">LINUX
+                                &middot; K8S &middot; TERRAFORM &middot; ANSIBLE</text>
+                        </svg>
+                    </div>
+                    <div class="hero-hud-bottom">
+                        <span>EXP // 10+ YEARS</span>
+                        <span>STACK // <span class="hero-hud-accent">AWS &middot; ECS/EKS &middot;
+                                TERRAFORM</span></span>
+                    </div>
                 </div>
             </div>
-            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-        </header>
 
-        <!-- About Me -->
-        <section>
-            <h3 class="section-title">About Me</h3>
-            <p>
-                Site Reliability Engineer (SRE) & Senior System Engineer with 10+ years of experience managing
-                large-scale infrastructure (700+ servers) and designing resilient cloud platforms. Specialized in
-                <strong>IaaS</strong> (AWS/GCP/Huawei Cloud), PaaS (ECS/Kubernetes/EKS), and <strong>SaaS</strong>
-                integration (IaC). Proven
-                track record of reducing operational costs by 20% and improving deployment efficiency by 60% through
-                automation. Bringing deep expertise in Linux systems internals and high-availability architecture.
-            </p>
-            <div style="margin-top: 1.5rem;">
-                <a href="resume.html"
-                    style="display: inline-flex; align-items: center; gap: 0.5rem; background: var(--primary-color); color: white; padding: 0.75rem 1.5rem; border-radius: 0.5rem; font-weight: 500;">
-                    <i class="fa-solid fa-envelope"></i> Request Full Resume
+            <div class="hero-footer-strip">
+                <div class="capability-strip">
+                    <div class="capability-item">
+                        <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <rect x="3" y="4" width="18" height="6" rx="1.5"></rect>
+                            <rect x="3" y="14" width="18" height="6" rx="1.5"></rect>
+                            <circle cx="7" cy="7" r="1"></circle>
+                            <circle cx="7" cy="17" r="1"></circle>
+                        </svg>
+                        <div>
+                            <div class="capability-title">Linux &amp; Systems</div>
+                            <div class="capability-sub">SUSE, RedHat, Ubuntu &middot; 700+ servers</div>
+                        </div>
+                    </div>
+                    <div class="capability-item">
+                        <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <path d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A5.5 5.5 0 0 0 7.7 8.4 4 4 0 0 0 6.5 19Z"></path>
+                        </svg>
+                        <div>
+                            <div class="capability-title">Cloud Platforms</div>
+                            <div class="capability-sub">AWS, Hybrid, ECS &amp; EKS</div>
+                        </div>
+                    </div>
+                    <div class="capability-item">
+                        <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <polyline points="8 7 3 12 8 17"></polyline>
+                            <polyline points="16 7 21 12 16 17"></polyline>
+                            <line x1="14" y1="5" x2="10" y2="19"></line>
+                        </svg>
+                        <div>
+                            <div class="capability-title">IaC &amp; CI/CD</div>
+                            <div class="capability-sub">Terraform, Ansible, Actions</div>
+                        </div>
+                    </div>
+                    <div class="capability-item">
+                        <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <path d="M3 12h4l3-7 4 14 3-7h4"></path>
+                        </svg>
+                        <div>
+                            <div class="capability-title">Reliability &amp; Ops</div>
+                            <div class="capability-sub">Monitoring, Backup &amp; Cost</div>
+                        </div>
+                    </div>
+                </div>
+
+                <a class="scroll-cue" href="#experience">
+                    <span>Scroll below</span>
+                    <span class="scroll-line" aria-hidden="true">
+                        <span class="scroll-dot"></span>
+                    </span>
                 </a>
             </div>
         </section>
 
-        <!-- Languages -->
-        <section>
-            <h3 class="section-title">Languages</h3>
-            <div class="language-badges" style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
-                <span class="lang-badge">
-                    <i class="fa-solid fa-globe"></i> English (Fluent)
-                </span>
-                <span class="lang-badge">
-                    <i class="fa-solid fa-book-open"></i> German (Learning)
-                </span>
+        <!-- 2. Experience Surface Band -->
+        <section class="surface-band" id="experience" aria-labelledby="experience-heading">
+            <div class="shell">
+                <p class="eyebrow">+ CAREER TRACK &middot; 2009 &ndash; PRESENT</p>
+                <h2 class="section-heading" id="experience-heading">Experience</h2>
+                <p class="section-lead">
+                    10+ years operating production telecom infrastructure, enterprise managed services, and cloud
+                    platforms.
+                </p>
+
+                <div class="logo-strip" aria-label="Organizations">
+                    <a class="logo-card" href="#exp-trivyst">
+                        <span class="logo-card-name">Trivyst</span>
+                        <span class="logo-card-meta">Cloud Platform &middot; 2025&ndash;Now</span>
+                    </a>
+                    <a class="logo-card" href="#exp-onenex">
+                        <span class="logo-card-name">Onenex</span>
+                        <span class="logo-card-meta">SRE &middot; 2024&ndash;2025</span>
+                    </a>
+                    <a class="logo-card" href="#exp-zte">
+                        <span class="logo-card-name">ZTE Corp</span>
+                        <span class="logo-card-meta">Sr. System Eng &middot; 2019&ndash;2024</span>
+                    </a>
+                    <a class="logo-card" href="#exp-huawei">
+                        <span class="logo-card-name">Huawei</span>
+                        <span class="logo-card-meta">Managed Service &middot; 2014&ndash;2018</span>
+                    </a>
+                    <a class="logo-card" href="#exp-early">
+                        <span class="logo-card-name">Early Career</span>
+                        <span class="logo-card-meta">Net &amp; Sys &middot; 2009&ndash;2014</span>
+                    </a>
+                </div>
+                <p class="band-footnote">
+                    TRIVYST (SG/TW REMOTE) &middot; ONENEX &middot; ZTE VAS (700+ SERVERS) &middot; HUAWEI NGBSS
+                    &middot; 2009&ndash;PRESENT
+                </p>
+
+                <div class="experience-list">
+                    <article class="exp-card reveal-target" id="exp-trivyst">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-role">Cloud Platform Engineer (Project-based)</h3>
+                                <p class="exp-company">Trivyst (HumbleLab Pte. Ltd) &middot; Remote &ndash;
+                                    Singapore-based team</p>
+                            </div>
+                            <span class="exp-date">Jun 2025 &ndash; Present</span>
+                        </div>
+                        <ul class="responsibility-list">
+                            <li>Architected and operated AWS cloud infrastructure using Terraform and Ansible for
+                                Infrastructure as Code automation.</li>
+                            <li>Designed and implemented CI/CD pipelines with GitHub Actions supporting zero-downtime
+                                deployments.</li>
+                            <li>Containerized applications using Docker and deployed on AWS ECS and EKS (Kubernetes).
+                            </li>
+                            <li>Developed Python and Bash automation scripts reducing manual operational workload.</li>
+                            <li>Built AI-assisted operational tools and RAG pipelines; collaborated with distributed
+                                team (Singapore &amp; Taiwan).</li>
+                        </ul>
+                    </article>
+
+                    <article class="exp-card reveal-target" id="exp-onenex">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-role">Site Reliability Engineer (SRE)</h3>
+                                <p class="exp-company">Onenex (Atlas Digi Myanmar Ltd.), Myanmar</p>
+                            </div>
+                            <span class="exp-date">Feb 2024 &ndash; Mar 2025</span>
+                        </div>
+                        <ul class="responsibility-list">
+                            <li>Supported AWS and Huawei Cloud environments, focusing on development servers, container
+                                operations, and infrastructure tasks.</li>
+                            <li>Managed Docker containers, wrote Dockerfiles, and pushed images to GitLab as part of
+                                deployment workflows.</li>
+                            <li>Performed system patching, backup verification, operational health checks, and cloud
+                                cost monitoring.</li>
+                            <li>Created service architecture diagrams and collaborated with developers on
+                                troubleshooting and operational issues.</li>
+                        </ul>
+                    </article>
+
+                    <article class="exp-card reveal-target" id="exp-zte">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-role">Senior System Engineer</h3>
+                                <p class="exp-company">ZTE Corporation, Myanmar</p>
+                            </div>
+                            <span class="exp-date">Jun 2019 &ndash; Feb 2024</span>
+                        </div>
+                        <ul class="responsibility-list">
+                            <li>Operated and maintained a large-scale production environment of 700+ servers supporting
+                                critical Value-Added Services (VAS).</li>
+                            <li>Performed advanced Linux system administration (SUSE, CGSL) and managed physical
+                                hardware including Blade servers and ZTE ZXCloud platforms.</li>
+                            <li>Led infrastructure migrations involving 100+ servers, using traffic analysis tools to
+                                minimize service impact.</li>
+                            <li>Strengthened Backup &amp; Disaster Recovery processes for Oracle, PostgreSQL, and Sybase
+                                databases.</li>
+                            <li>Improved security posture through vulnerability scanning, system hardening, and
+                                monitored ZTE Private Cloud (TECS) and VMware environments.</li>
+                        </ul>
+                    </article>
+
+                    <article class="exp-card reveal-target" id="exp-huawei">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-role">Infrastructure Managed Service Engineer</h3>
+                                <p class="exp-company">Huawei Technologies, Myanmar</p>
+                            </div>
+                            <span class="exp-date">Feb 2014 &ndash; Sept 2018</span>
+                        </div>
+                        <ul class="responsibility-list">
+                            <li>Maintained high availability for NGBSS mission-critical systems and supported NOC
+                                operations for incident resolution.</li>
+                            <li>Administered large-scale Linux (SUSE) infrastructure, Huawei storage (OceanStor), and
+                                backup systems (Simpana CommVault).</li>
+                            <li>Managed network security via FortiGate firewalls and McAfee IPS/IDS, following ITIL and
+                                ITSM processes.</li>
+                            <li>Supported database operations, vendor coordination, technical documentation, and HSE
+                                compliance.</li>
+                        </ul>
+                    </article>
+
+                    <article class="exp-card reveal-target" id="exp-early">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-role">Network &amp; System Engineer (Early Career)</h3>
+                                <p class="exp-company">Net City, Cyber City, ACE Data Systems &amp; COM</p>
+                            </div>
+                            <span class="exp-date">Sept 2009 &ndash; May 2014</span>
+                        </div>
+                        <ul class="responsibility-list">
+                            <li>Increased internet uptime to 98%, managing WAN/LAN networks, by configuring load
+                                balancing at Net City.</li>
+                            <li>Supported secure operations, reducing hardware failures by 30%, through repairs and
+                                monitoring at Cyber City and COM/ACE.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
         </section>
 
+        <!-- 3. About & Focus Split -->
+        <section class="shell section-block" id="about" aria-labelledby="about-heading">
+            <div class="split-grid">
+                <div class="wireframe-card reveal-target">
+                    <svg class="wireframe-svg" viewBox="0 0 320 240" fill="none" aria-hidden="true">
+                        <g stroke="var(--color-border)" stroke-width="1">
+                            <polygon points="160,26 252,78 160,130 68,78"></polygon>
+                            <polygon points="68,78 160,130 160,214 68,162"></polygon>
+                            <polygon points="252,78 160,130 160,214 252,162"></polygon>
+                        </g>
+                        <g stroke="var(--color-accent)" stroke-width="1.2" stroke-dasharray="3 4">
+                            <polygon points="160,52 216,84 160,116 104,84"></polygon>
+                            <line x1="160" y1="116" x2="160" y2="188"></line>
+                            <line x1="104" y1="84" x2="104" y2="152"></line>
+                            <line x1="216" y1="84" x2="216" y2="152"></line>
+                        </g>
+                        <g fill="var(--color-accent)">
+                            <circle cx="160" cy="26" r="3"></circle>
+                            <circle cx="252" cy="78" r="2.5"></circle>
+                            <circle cx="68" cy="78" r="2.5"></circle>
+                            <circle cx="160" cy="130" r="3.5"></circle>
+                            <circle cx="160" cy="214" r="3"></circle>
+                        </g>
+                        <text x="16" y="24" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                            font-size="10">NODE.TOPOLOGY // PROD</text>
+                        <text x="16" y="226" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                            font-size="10">LINUX
+                            &middot; BACKUP &middot; DR &middot; CONTAINERS</text>
+                    </svg>
+                </div>
 
-        <!-- Experience -->
-        <section>
-            <h3 class="section-title">Experience</h3>
-
-
-            <div class="timeline-item">
-                <div class="timeline-date">Jun 2025 - Present</div>
-                <div class="timeline-title">Cloud Platform Engineer</div>
-                <div class="timeline-subtitle">Trivyst (HumbleLab Pte.Ltd), Singapore (Remote)</div>
-                <ul class="responsibility-list">
-                    <li>Architect and operate highly resilient AWS cloud infrastructure, achieving 99.99% uptime for
-                        global client workloads.</li>
-                    <li>Defined and monitored SLIs/SLOs to ensure service reliability, utilizing <strong>Error
-                            Budgets</strong> to make data-driven decisions on release velocity versus stability.</li>
-                    <li>Drive Infrastructure as Code (IaC) adoption using Terraform and Ansible, fully automating
-                        environment provisioning and configuration management.</li>
-                    <li>Implement trunk-based CI/CD pipelines with GitHub Actions, standardizing automated testing and
-                        zero-downtime releases.</li>
-                    <li>Develop Python and Bash automation scripts that reduced manual operational workload by over 60%.
-                    </li>
-                    <li>Containerize applications using Docker, ensuring consistency across development, staging, and
-                        production environments.</li>
-                    <li>Modernized infrastructure by deploying and scaling containerized applications using AWS ECS and
-                        EKS (Kubernetes), improving system reliability and deployment frequency.</li>
-                    <li>Developed autonomous AI agents to automate complex multi-step workflows, integrating LLMs with
-                        internal APIs to streamline operations.</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-date">Feb 2024 - Mar 2025</div>
-                <div class="timeline-title">Site Reliability Engineer (SRE)</div>
-                <div class="timeline-subtitle">Onenex (Atlas Digi Myanmar Ltd.), Myanmar</div>
-                <ul class="responsibility-list">
-                    <li>Optimized AWS infrastructure to reduce monthly operational costs by 20% through resource
-                        rightsizing and reserved instance strategies.</li>
-                    <li>Managed AWS and Huawei Cloud infrastructure and hybrid environments, supporting scalable
-                        enterprise solutions.</li>
-                    <li>Enhanced system reliability and achieved 99.99% uptime by automating configuration management
-                        across Ubuntu fleets using Ansible.</li>
-                    <li>Implemented robust Backup & Disaster Recovery strategies using AWS Backup, ensuring data
-                        integrity and compliance with RPO/RTO targets.</li>
-                    <li>Automated environment provisioning for multiple projects using Ansible, reducing setup time from
-                        days to hours.</li>
-                    <li>Resolved interactive incidents monthly by implementing proactive alerting via CloudWatch and New
-                        Relic.</li>
-                    <li>Established proactive monitoring frameworks using Prometheus, Grafana, New Relic, AWS CloudWatch
-                        and Uptime Robot to maintain high availability and 99.9% uptime, aligning technical metrics
-                        (SLIs) with business agreements (SLAs).</li>
-                    <li>Managed cloud budget and cost estimation, delivering monthly optimization reports that
-                        identified and eliminated waste in underutilized resources.</li>
-                    <li>Streamlined software delivery by migrating legacy deployment scripts to modular, reusable GitLab
-                        CI templates, improving pipeline maintainability across multiple projects.</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-date">Jun 2019 – Feb 2024</div>
-                <div class="timeline-title">Senior System Engineer (VAS Product)</div>
-                <div class="timeline-subtitle">ZTE Corporation, Myanmar</div>
-                <ul class="responsibility-list">
-                    <li>Led engineering for a 700+ server production environment, ensuring stability for critical
-                        Value-Added Services (VAS).</li>
-                    <li>Improved operational efficiency by 50% through rigorous Linux administration (SUSE, CGSL) and
-                        hardware management (Blade servers).</li>
-                    <li>Executed complex infrastructure projects including rack installation and data commissioning,
-                        reducing migration downtime by 30%.</li>
-                    <li>Managed ZTE Private Cloud (TECS) with 99.9% availability, supporting critical VAS platforms
-                        (SMSC, SDP, USSDGW) for GSM/CDMA/PSTN networks.</li>
-                    <li>Reduced migration downtime by 30% for 100+ server transitions by performing signaling traces
-                        using TCP Dump to optimize network performance.</li>
-                    <li>Improved operational efficiency by 50% through rigorous Linux administration (SUSE, CGSL) and
-                        hardware management (Blade Servers, ZTE ZXCloud E9000).</li>
-                    <li>Enhanced Backup & DR processes by 25%, managing Oracle database, PostgreSQL database, and Sybase
-                        databases and ensuring data integrity across DR sites.</li>
-                    <li>Secured operations by mitigating 40+ threats annually through vulnerability scans, security
-                        agent deployment, and network hardening.</li>
-                    <li>Monitored infrastructure performance using NetNumen U31, Zabbix, and alarm systems to ensure
-                        uninterrupted service delivery.</li>
-                    <li>Integrated new products and services into VAS platforms, managing VMware vCenter, VMware ESXi
-                        and ZTE cloud platforms (NFVO, VNFM).</li>
-                    <li>Led physical and application migrations, including hardware installation, cabling, and data
-                        commissioning while ensuring compliance with HSE rules.</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-date">Feb 2014 – Sept 2018</div>
-                <div class="timeline-title">Infrastructure Managed Service Engineer</div>
-                <div class="timeline-subtitle">Huawei Technologies, Myanmar</div>
-                <ul class="responsibility-list">
-                    <li>Maintained 99.95% uptime for NGBSS mission-critical systems.</li>
-                    <li>Administered 500+ large-scale Linux (SUSE) infrastructure and storage systems (OceanStor),
-                        improving storage performance by 15%.</li>
-                    <li>Streamlined Linux OS administration (SUSE) for server maintenance, boosting issue resolution
-                        speed and improving uptime by 25% through proactive monitoring.</li>
-                    <li>Managed FortiGate firewalls and McAfee IPS/IDS to safeguard infrastructure, ensuring compliance
-                        with ITIL and ITSM processes.</li>
-                    <li>Administered Simpana CommVault Backup system and Huawei OceanStor 9000 storage, enhancing data
-                        backup efficiency by 80% for seamless disaster recovery.</li>
-                    <li>Monitored system health using Huawei iManager (U2000) and HP tools (SiteScope, NNMi), optimizing
-                        NGBSS and PCRF systems.</li>
-                    <li>Led NOC team operations, overseeing 24/7 monitoring and resolving incidents via HP Service
-                        Manager ticketing (ITSM) and HP TeMIP tools.</li>
-                    <li>Maintained Huawei ATAE/USAU servers and Universal Server Manager (USM), ensuring reliable
-                        infrastructure performance.</li>
-                    <li>Applied Oracle SQL database skills to assist in database maintenance and backup/recovery
-                        strategies.</li>
-                    <li>Collaborated with vendors for procurement and maintained detailed documentation, ensuring
-                        compliance with HSE standards.</li>
-                </ul>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-date">September 2009 – May 2014</div>
-                <div class="timeline-title">Network & System Engineer (Early Career)</div>
-                <div class="timeline-subtitle">Net City, Cyber City, ACE Data Systems & COM</div>
-                <ul class="responsibility-list">
-                    <li>Increased internet uptime to 98%, managing WAN/LAN networks, by configuring load balancing
-                        at
-                        Net City.</li>
-                    <li>Supported secure operations, reducing hardware failures by 30%, through repairs and
-                        monitoring
-                        at Cyber City and COM/ACE.</li>
-                </ul>
-            </div>
-    </div>
-    </section>
-
-    <!-- Skills -->
-    <section>
-        <h3 class="section-title" style="display: block; text-align: center;">Skills</h3>
-
-        <div class="tech-stack">
-            <div class="tech-category">
-                <h4>Cloud & Virtualization</h4>
-                <div class="tags">
-                    <span>AWS</span>
-                    <span>GCP</span>
-                    <span>Huawei Cloud</span>
-                    <span>ZTE TECS</span>
-                    <span>VMware</span>
-                    <span>Kubernetes</span>
+                <div class="reveal-target">
+                    <p class="eyebrow">+ ABOUT ME</p>
+                    <h2 class="section-heading" id="about-heading">Practical systems, built to stay reliable.</h2>
+                    <p class="about-body">
+                        Strong background in Linux systems, infrastructure operations, backup &amp; recovery, and cloud
+                        cost awareness. Currently focused on practical cloud infrastructure, containerization, and
+                        automation.
+                    </p>
+                    <div class="lang-row">
+                        <span class="mono-pill">English &middot; Fluent</span>
+                        <span class="mono-pill">German &middot; Learning</span>
+                        <span class="mono-pill">700+ Servers Operated</span>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div class="tech-category">
-                <h4>System Administration</h4>
-                <div class="tags">
-                    <span>Linux (RedHat/Ubuntu/CentOS/SUSE/CGSL)</span>
-                    <span>Windows Server</span>
-                    <span>Server Management (ATAC/ATAE Blade Server/ZTE R5300)</span>
-                    <span>IAM</span>
-                    <span>Active Directory</span>
-                </div>
+        <!-- 4. Work / Projects Section -->
+        <section class="shell section-block" id="work" aria-labelledby="work-heading">
+            <p class="eyebrow">+ SELECTED WORK</p>
+            <h2 class="section-heading" id="work-heading">Projects &amp; Infrastructure</h2>
+            <p class="section-lead">
+                Hands-on AWS, Kubernetes, Terraform, and operational automation builds structured around real
+                engineering
+                problems.
+            </p>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-btn" type="button" data-filter="cloud" aria-pressed="false">Cloud &amp;
+                    IaC</button>
+                <button class="filter-btn" type="button" data-filter="containers" aria-pressed="false">Containers /
+                    K8s</button>
+                <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation &amp;
+                    AI</button>
+                <button class="filter-btn" type="button" data-filter="foundations"
+                    aria-pressed="false">Foundations</button>
             </div>
 
-            <div class="tech-category">
-                <h4>Network & Infrastructure</h4>
-                <div class="tags">
-                    <span>TCP Dump</span>
-                    <span>Brocade SW300</span>
-                    <span>Load Balancing</span>
-                    <span>Rack Installation</span>
-                    <span>Server Mounting</span>
-                    <span>Cabling</span>
-                    <span>Data Commissioning</span>
-                </div>
+            <!-- 2 Featured Alternating Project Cards -->
+            <div class="featured-projects">
+                <article class="featured-card reveal-target" data-category="cloud containers">
+                    <div class="featured-copy">
+                        <div>
+                            <p class="eyebrow">01 / INFRASTRUCTURE AS CODE</p>
+                            <h3 class="featured-title">High-Availability Web App on AWS ECS</h3>
+                            <div class="project-structured">
+                                <p><strong>Problem:</strong> Manual server setups lack repeatable provisioning,
+                                    least-privilege isolation, and automated delivery.</p>
+                                <p><strong>What I did:</strong> Provisioned resilient infrastructure using Terraform and
+                                    deployed a Dockerized application on AWS ECS Fargate with an Application Load
+                                    Balancer, IAM policies, and GitHub Actions CI/CD.</p>
+                                <p><strong>Tools:</strong> AWS ECS Fargate, ALB, Terraform, Docker, IAM, GitHub Actions
+                                </p>
+                                <p><strong>Result:</strong> Practiced production-style deployment and Infrastructure as
+                                    Code workflows with automated updates.</p>
+                            </div>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">Terraform</span>
+                            <span class="mono-pill">ECS Fargate</span>
+                            <span class="mono-pill">GitHub Actions</span>
+                        </div>
+                        <div>
+                            <a class="btn btn-primary"
+                                href="https://sideways-quesadilla-2e7.notion.site/High-Availability-Web-App-on-AWS-ECS-Terraform-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
+                                target="_blank" rel="noopener noreferrer">
+                                VIEW WRITEUP <span aria-hidden="true">&#8599;</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="featured-visual" aria-hidden="true">
+                        <svg width="440" height="220" viewBox="0 0 440 220" fill="none">
+                            <rect x="12" y="16" width="416" height="188" rx="12" stroke="var(--color-border)"
+                                fill="var(--color-surface)"></rect>
+                            <rect x="32" y="38" width="106" height="44" rx="8" stroke="var(--color-accent)"
+                                fill="var(--color-canvas)"></rect>
+                            <text x="85" y="64" text-anchor="middle" fill="var(--color-ink)"
+                                font-family="Geist Mono, monospace" font-size="12">ALB</text>
+                            <rect x="167" y="38" width="106" height="44" rx="8" stroke="var(--color-border)"
+                                fill="var(--color-canvas)"></rect>
+                            <text x="220" y="64" text-anchor="middle" fill="var(--color-accent)"
+                                font-family="Geist Mono, monospace" font-size="12">ECS</text>
+                            <rect x="302" y="38" width="106" height="44" rx="8" stroke="var(--color-border)"
+                                fill="var(--color-canvas)"></rect>
+                            <text x="355" y="64" text-anchor="middle" fill="var(--color-muted)"
+                                font-family="Geist Mono, monospace" font-size="12">IAM</text>
+                            <line x1="138" y1="60" x2="167" y2="60" stroke="var(--color-accent)" stroke-dasharray="3 3">
+                            </line>
+                            <line x1="273" y1="60" x2="302" y2="60" stroke="var(--color-border)"></line>
+                            <rect x="32" y="110" width="376" height="72" rx="10" stroke="var(--color-border)"
+                                fill="var(--color-canvas)"></rect>
+                            <text x="50" y="137" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                                font-size="11">PIPELINE // GITHUB ACTIONS</text>
+                            <text x="50" y="162" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                                font-size="11">terraform apply &rarr; docker build &rarr; ecs deploy</text>
+                        </svg>
+                    </div>
+                </article>
+
+                <article class="featured-card featured-card--reverse reveal-target" data-category="cloud automation">
+                    <div class="featured-copy">
+                        <div>
+                            <p class="eyebrow">02 / SERVERLESS &amp; FINOPS</p>
+                            <h3 class="featured-title">AWS Cost Saver Bot</h3>
+                            <div class="project-structured">
+                                <p><strong>Problem:</strong> Unusual daily AWS spend and idle resources can go unnoticed
+                                    without regular manual billing checks.</p>
+                                <p><strong>What I did:</strong> Built a serverless solution that analyzes daily AWS
+                                    spend, detects unusual cost patterns, and sends automated reports via SNS and
+                                    Telegram.</p>
+                                <p><strong>Tools:</strong> Python (boto3), AWS Lambda, AWS Cost Explorer, Amazon SNS,
+                                    Telegram API</p>
+                                <p><strong>Result:</strong> Provided practical daily cost visibility and early anomaly
+                                    detection notifications.</p>
+                            </div>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">Python (boto3)</span>
+                            <span class="mono-pill">AWS Lambda</span>
+                            <span class="mono-pill">SNS &amp; Telegram</span>
+                        </div>
+                        <div>
+                            <a class="btn btn-primary"
+                                href="https://sideways-quesadilla-2e7.notion.site/AWS-Cost-Saver-Bot-The-Waste-Hunter-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
+                                target="_blank" rel="noopener noreferrer">
+                                VIEW WRITEUP <span aria-hidden="true">&#8599;</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="featured-visual" aria-hidden="true">
+                        <svg width="440" height="220" viewBox="0 0 440 220" fill="none">
+                            <rect x="12" y="16" width="416" height="188" rx="12" stroke="var(--color-border)"
+                                fill="var(--color-surface)"></rect>
+                            <polyline points="36,154 112,130 178,140 248,78 318,118 402,98" stroke="var(--color-accent)"
+                                stroke-width="2.2" fill="none"></polyline>
+                            <circle cx="248" cy="78" r="5.5" fill="var(--color-accent)"></circle>
+                            <text x="36" y="48" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                                font-size="11">FINOPS
+                                // DAILY SPEND MONITOR</text>
+                            <text x="262" y="74" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                                font-size="11">SPIKE
+                                ALERT &rarr; SNS/TG</text>
+                            <line x1="36" y1="176" x2="404" y2="176" stroke="var(--color-border)"></line>
+                        </svg>
+                    </div>
+                </article>
             </div>
 
-            <div class="tech-category">
-                <h4>Monitoring & SRE</h4>
-                <div class="tags">
-                    <span>Prometheus</span>
-                    <span>Grafana</span>
-                    <span>Zabbix</span>
-                    <span>ZTE NetNumen U31</span>
-                    <span>AWS CloudWatch</span>
-                    <span>New Relic</span>
-                    <span>Datadog</span>
-                    <span>Huawei I2000</span>
-                    <span>Uptime Robot</span>
-                    <span>SLO/SLI/SLA</span>
+            <!-- Selected Projects Archive Grid -->
+            <div class="archive-grid">
+                <a class="archive-card reveal-target" data-category="automation cloud"
+                    href="https://sideways-quesadilla-2e7.notion.site/autonomous-AWS-SysAdmin-Agent-AI-MCP-2f498079e42f80a4b9fdec93f3338893?source=copy_link"
+                    target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <div class="archive-card-top">
+                            <svg class="archive-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <rect x="4" y="6" width="16" height="12" rx="3"></rect>
+                                <circle cx="9" cy="12" r="1"></circle>
+                                <circle cx="15" cy="12" r="1"></circle>
+                                <line x1="12" y1="2" x2="12" y2="6"></line>
+                            </svg>
+                            <span class="archive-index">03 / AI-ASSISTED OPS</span>
+                        </div>
+                        <h3 class="archive-title">Autonomous AWS SysAdmin Agent (AI/MCP)</h3>
+                        <div class="project-structured">
+                            <p><strong>Problem:</strong> Routine server diagnostics and log checks across cloud
+                                instances often require repetitive manual SSH investigation.</p>
+                            <p><strong>What I did:</strong> Designed an experimental agentic control plane and built a
+                                headless agent that can perform basic server diagnostics and suggest remediation steps.
+                            </p>
+                            <p><strong>Tools:</strong> AWS Fargate, Terraform, MCP, Python, AWS Secrets Manager</p>
+                            <p><strong>Result:</strong> Explored AI-assisted operations for routine infrastructure tasks
+                                while keeping remediation reviewable.</p>
+                        </div>
+                        <div class="archive-flow" aria-hidden="true">
+                            <svg width="360" height="118" viewBox="0 0 360 118" fill="none">
+                                <rect x="6" y="6" width="348" height="106" rx="10" stroke="var(--color-border)"
+                                    fill="var(--color-surface)"></rect>
+                                <text x="18" y="24" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                                    font-size="9">AGENTIC FLOW // MCP</text>
+                                <rect x="18" y="34" width="92" height="34" rx="7" stroke="var(--color-accent)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="64" y="55" text-anchor="middle" fill="var(--color-ink)"
+                                    font-family="Geist Mono, monospace" font-size="10">FARGATE</text>
+                                <line x1="110" y1="51" x2="134" y2="51" stroke="var(--color-accent)"
+                                    stroke-dasharray="3 3"></line>
+                                <rect x="134" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="180" y="55" text-anchor="middle" fill="var(--color-accent)"
+                                    font-family="Geist Mono, monospace" font-size="10">MCP</text>
+                                <line x1="226" y1="51" x2="250" y2="51" stroke="var(--color-border)"></line>
+                                <rect x="250" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="296" y="55" text-anchor="middle" fill="var(--color-muted)"
+                                    font-family="Geist Mono, monospace" font-size="10">DIAGNOSTICS</text>
+                                <rect x="18" y="78" width="324" height="24" rx="6" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="30" y="94" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                                    font-size="9">SECRETS MGR &rarr; REVIEWABLE REMEDIATION</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="archive-footer">
+                        <span>Notion Case Notes</span>
+                        <span aria-hidden="true">&#8599;</span>
+                    </div>
+                </a>
 
-                    <span>Incident Management</span>
+                <a class="archive-card reveal-target" data-category="containers cloud"
+                    href="https://sideways-quesadilla-2e7.notion.site/Production-Grade-EKS-Cluster-Architecture-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
+                    target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <div class="archive-card-top">
+                            <svg class="archive-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <polygon points="12 2 21 7 21 17 12 22 3 17 3 7"></polygon>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                            <span class="archive-index">04 / KUBERNETES</span>
+                        </div>
+                        <h3 class="archive-title">Production-Grade EKS Cluster</h3>
+                        <div class="project-structured">
+                            <p><strong>Problem:</strong> Operating a reliable Kubernetes cluster on AWS requires
+                                coordinated networking, access control, and repeatable setup.</p>
+                            <p><strong>What I did:</strong> Architected a highly available Kubernetes cluster on AWS EKS
+                                using Terraform, including VPC networking, IAM roles, OIDC pod identity, and basic CI/CD
+                                integration.</p>
+                            <p><strong>Tools:</strong> AWS EKS, Kubernetes, Terraform, VPC, IAM, OIDC</p>
+                            <p><strong>Result:</strong> Built a reusable Infrastructure as Code foundation for scalable
+                                container workloads.</p>
+                        </div>
+                        <div class="archive-flow" aria-hidden="true">
+                            <svg width="360" height="118" viewBox="0 0 360 118" fill="none">
+                                <rect x="6" y="6" width="348" height="106" rx="10" stroke="var(--color-border)"
+                                    fill="var(--color-surface)"></rect>
+                                <text x="18" y="24" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                                    font-size="9">IAC FLOW // TERRAFORM</text>
+                                <rect x="18" y="34" width="92" height="34" rx="7" stroke="var(--color-accent)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="64" y="55" text-anchor="middle" fill="var(--color-ink)"
+                                    font-family="Geist Mono, monospace" font-size="10">VPC</text>
+                                <line x1="110" y1="51" x2="134" y2="51" stroke="var(--color-accent)"
+                                    stroke-dasharray="3 3"></line>
+                                <rect x="134" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="180" y="55" text-anchor="middle" fill="var(--color-accent)"
+                                    font-family="Geist Mono, monospace" font-size="10">EKS</text>
+                                <line x1="226" y1="51" x2="250" y2="51" stroke="var(--color-border)"></line>
+                                <rect x="250" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="296" y="55" text-anchor="middle" fill="var(--color-muted)"
+                                    font-family="Geist Mono, monospace" font-size="10">OIDC/IAM</text>
+                                <rect x="18" y="78" width="324" height="24" rx="6" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="30" y="94" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                                    font-size="9">TERRAFORM &rarr; K8S CLUSTER &rarr; CI/CD</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="archive-footer">
+                        <span>Notion Architecture</span>
+                        <span aria-hidden="true">&#8599;</span>
+                    </div>
+                </a>
+
+                <a class="archive-card reveal-target" data-category="foundations cloud"
+                    href="https://github.com/bobohan777/Frontend-ToDo-App_Slack-Alerts-for-S3-Bucket-Changes"
+                    target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <div class="archive-card-top">
+                            <svg class="archive-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                                <path d="M13.7 21a2 2 0 0 1-3.4 0"></path>
+                            </svg>
+                            <span class="archive-index">05 / WEB &amp; ALERTS</span>
+                        </div>
+                        <h3 class="archive-title">Frontend ToDo App &amp; Slack Alerts</h3>
+                        <p class="archive-short">
+                            Deployed a static frontend application using AWS CloudFront and S3, paired with real-time
+                            Slack alerts for bucket changes.
+                        </p>
+                        <div class="archive-flow" aria-hidden="true">
+                            <svg width="360" height="118" viewBox="0 0 360 118" fill="none">
+                                <rect x="6" y="6" width="348" height="106" rx="10" stroke="var(--color-border)"
+                                    fill="var(--color-surface)"></rect>
+                                <text x="18" y="24" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                                    font-size="9">EVENT FLOW // S3 WATCH</text>
+                                <rect x="18" y="34" width="92" height="34" rx="7" stroke="var(--color-accent)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="64" y="55" text-anchor="middle" fill="var(--color-ink)"
+                                    font-family="Geist Mono, monospace" font-size="10">CLOUDFRONT</text>
+                                <line x1="110" y1="51" x2="134" y2="51" stroke="var(--color-accent)"
+                                    stroke-dasharray="3 3"></line>
+                                <rect x="134" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="180" y="55" text-anchor="middle" fill="var(--color-accent)"
+                                    font-family="Geist Mono, monospace" font-size="10">S3 BUCKET</text>
+                                <line x1="226" y1="51" x2="250" y2="51" stroke="var(--color-border)"></line>
+                                <rect x="250" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="296" y="55" text-anchor="middle" fill="var(--color-muted)"
+                                    font-family="Geist Mono, monospace" font-size="10">SLACK</text>
+                                <rect x="18" y="78" width="324" height="24" rx="6" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="30" y="94" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                                    font-size="9">STATIC APP &rarr; BUCKET EVENT &rarr; ALERT</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="archive-footer">
+                        <span>GitHub Repository</span>
+                        <span aria-hidden="true">&#8599;</span>
+                    </div>
+                </a>
+
+                <a class="archive-card reveal-target" data-category="foundations"
+                    href="https://github.com/bobohan777/Setup-WordPress-on-EC2.git" target="_blank"
+                    rel="noopener noreferrer">
+                    <div>
+                        <div class="archive-card-top">
+                            <svg class="archive-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                            </svg>
+                            <span class="archive-index">06 / COMPUTE &amp; CMS</span>
+                        </div>
+                        <h3 class="archive-title">WordPress on EC2</h3>
+                        <p class="archive-short">
+                            Deployed a WordPress site on AWS EC2 with automated server configuration and setup scripts.
+                        </p>
+                        <div class="archive-flow" aria-hidden="true">
+                            <svg width="360" height="118" viewBox="0 0 360 118" fill="none">
+                                <rect x="6" y="6" width="348" height="106" rx="10" stroke="var(--color-border)"
+                                    fill="var(--color-surface)"></rect>
+                                <text x="18" y="24" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                                    font-size="9">PROVISION FLOW // EC2</text>
+                                <rect x="18" y="34" width="92" height="34" rx="7" stroke="var(--color-accent)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="64" y="55" text-anchor="middle" fill="var(--color-ink)"
+                                    font-family="Geist Mono, monospace" font-size="10">SCRIPTS</text>
+                                <line x1="110" y1="51" x2="134" y2="51" stroke="var(--color-accent)"
+                                    stroke-dasharray="3 3"></line>
+                                <rect x="134" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="180" y="55" text-anchor="middle" fill="var(--color-accent)"
+                                    font-family="Geist Mono, monospace" font-size="10">AWS EC2</text>
+                                <line x1="226" y1="51" x2="250" y2="51" stroke="var(--color-border)"></line>
+                                <rect x="250" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="296" y="55" text-anchor="middle" fill="var(--color-muted)"
+                                    font-family="Geist Mono, monospace" font-size="10">WORDPRESS</text>
+                                <rect x="18" y="78" width="324" height="24" rx="6" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="30" y="94" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                                    font-size="9">AUTOMATED SETUP &rarr; WEB SERVER &rarr; CMS</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="archive-footer">
+                        <span>GitHub Repository</span>
+                        <span aria-hidden="true">&#8599;</span>
+                    </div>
+                </a>
+
+                <a class="archive-card reveal-target" data-category="foundations automation"
+                    href="https://github.com/bobohan777/Create-Continuous-Delivery-Pipeline.git" target="_blank"
+                    rel="noopener noreferrer">
+                    <div>
+                        <div class="archive-card-top">
+                            <svg class="archive-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <circle cx="6" cy="6" r="3"></circle>
+                                <circle cx="18" cy="18" r="3"></circle>
+                                <path d="M8.6 7.4 15.4 16.6"></path>
+                            </svg>
+                            <span class="archive-index">07 / DELIVERY</span>
+                        </div>
+                        <h3 class="archive-title">CI/CD Pipeline</h3>
+                        <p class="archive-short">
+                            Implemented a continuous delivery pipeline using GitHub Actions and AWS deployment targets.
+                        </p>
+                        <div class="archive-flow" aria-hidden="true">
+                            <svg width="360" height="118" viewBox="0 0 360 118" fill="none">
+                                <rect x="6" y="6" width="348" height="106" rx="10" stroke="var(--color-border)"
+                                    fill="var(--color-surface)"></rect>
+                                <text x="18" y="24" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                                    font-size="9">DELIVERY FLOW // ACTIONS</text>
+                                <rect x="18" y="34" width="92" height="34" rx="7" stroke="var(--color-accent)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="64" y="55" text-anchor="middle" fill="var(--color-ink)"
+                                    font-family="Geist Mono, monospace" font-size="10">GIT PUSH</text>
+                                <line x1="110" y1="51" x2="134" y2="51" stroke="var(--color-accent)"
+                                    stroke-dasharray="3 3"></line>
+                                <rect x="134" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="180" y="55" text-anchor="middle" fill="var(--color-accent)"
+                                    font-family="Geist Mono, monospace" font-size="10">ACTIONS</text>
+                                <line x1="226" y1="51" x2="250" y2="51" stroke="var(--color-border)"></line>
+                                <rect x="250" y="34" width="92" height="34" rx="7" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="296" y="55" text-anchor="middle" fill="var(--color-muted)"
+                                    font-family="Geist Mono, monospace" font-size="10">AWS</text>
+                                <rect x="18" y="78" width="324" height="24" rx="6" stroke="var(--color-border)"
+                                    fill="var(--color-canvas)"></rect>
+                                <text x="30" y="94" fill="var(--color-accent)" font-family="Geist Mono, monospace"
+                                    font-size="9">BUILD &rarr; TEST &rarr; DEPLOY TO AWS</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="archive-footer">
+                        <span>GitHub Repository</span>
+                        <span aria-hidden="true">&#8599;</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 5. Skills Surface Band -->
+        <section class="surface-band" id="skills" aria-labelledby="skills-heading">
+            <div class="shell">
+                <p class="eyebrow">+ TECHNICAL CAPABILITIES</p>
+                <h2 class="section-heading" id="skills-heading">Systems, Cloud, Automation</h2>
+                <p class="section-lead">
+                    Core operational strengths across Linux administration, AWS infrastructure, IaC, observability, and
+                    scripting.
+                </p>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>System Administration</h3>
+                            <span class="skill-num">01</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">Linux (RedHat/Ubuntu/CentOS/SUSE/CGSL)</span>
+                            <span class="mono-pill">Windows Server</span>
+                            <span class="mono-pill">Blade Servers (ATAC/ATAE/ZTE R5300)</span>
+                            <span class="mono-pill">IAM</span>
+                            <span class="mono-pill">Active Directory</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>Cloud &amp; Virtualization</h3>
+                            <span class="skill-num">02</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">AWS</span>
+                            <span class="mono-pill">GCP</span>
+                            <span class="mono-pill">Huawei Cloud</span>
+                            <span class="mono-pill">ZTE TECS</span>
+                            <span class="mono-pill">VMware</span>
+                            <span class="mono-pill">Kubernetes</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>DevOps &amp; Automation</h3>
+                            <span class="skill-num">03</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">Docker (Containerization)</span>
+                            <span class="mono-pill">Terraform (IaC)</span>
+                            <span class="mono-pill">Ansible</span>
+                            <span class="mono-pill">Git (VCS)</span>
+                            <span class="mono-pill">GitHub Actions</span>
+                            <span class="mono-pill">CI/CD (GitLab/CircleCI)</span>
+                            <span class="mono-pill">Jenkins</span>
+                            <span class="mono-pill">SonarQube</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>Monitoring &amp; Operations</h3>
+                            <span class="skill-num">04</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">Prometheus</span>
+                            <span class="mono-pill">Grafana</span>
+                            <span class="mono-pill">Zabbix</span>
+                            <span class="mono-pill">ZTE NetNumen U31</span>
+                            <span class="mono-pill">AWS CloudWatch</span>
+                            <span class="mono-pill">New Relic</span>
+                            <span class="mono-pill">Datadog</span>
+                            <span class="mono-pill">Huawei I2000</span>
+                            <span class="mono-pill">Uptime Robot</span>
+                            <span class="mono-pill">SLO/SLI/SLA</span>
+                            <span class="mono-pill">Incident Management</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>Programming &amp; Scripting</h3>
+                            <span class="skill-num">05</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">Bash</span>
+                            <span class="mono-pill">Python</span>
+                            <span class="mono-pill">YAML</span>
+                            <span class="mono-pill">JSON</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>Network &amp; Infrastructure</h3>
+                            <span class="skill-num">06</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">TCP Dump</span>
+                            <span class="mono-pill">Brocade SW300</span>
+                            <span class="mono-pill">Load Balancing</span>
+                            <span class="mono-pill">Rack Installation</span>
+                            <span class="mono-pill">Server Mounting</span>
+                            <span class="mono-pill">Cabling</span>
+                            <span class="mono-pill">Data Commissioning</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>Databases</h3>
+                            <span class="skill-num">07</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">Oracle SQL</span>
+                            <span class="mono-pill">PostgreSQL</span>
+                            <span class="mono-pill">Sybase</span>
+                            <span class="mono-pill">MySQL</span>
+                            <span class="mono-pill">MariaDB</span>
+                            <span class="mono-pill">Vector DB (AlloyDB)</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>Management &amp; Soft Skills</h3>
+                            <span class="skill-num">08</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">ITSM</span>
+                            <span class="mono-pill">ITIL</span>
+                            <span class="mono-pill">SCRUM (Agile)</span>
+                            <span class="mono-pill">Problem-Solving</span>
+                            <span class="mono-pill">Adaptability</span>
+                            <span class="mono-pill">Self-Learning</span>
+                            <span class="mono-pill">Time Management</span>
+                            <span class="mono-pill">Debugging</span>
+                            <span class="mono-pill">Collaboration</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal-target">
+                        <div class="skill-card-head">
+                            <h3>AI-Assisted Operations</h3>
+                            <span class="skill-num">09</span>
+                        </div>
+                        <div class="pill-group">
+                            <span class="mono-pill">Model Context Protocol (MCP)</span>
+                            <span class="mono-pill">n8n Workflow Automation</span>
+                            <span class="mono-pill">LLM API Integration</span>
+                            <span class="mono-pill">Prompt Engineering</span>
+                            <span class="mono-pill">AI-Assisted Troubleshooting</span>
+                            <span class="mono-pill">Workflow Automation</span>
+                        </div>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <div class="tech-category">
-                <h4>Databases</h4>
-                <div class="tags">
-                    <span>Oracle SQL</span>
-                    <span>PostgreSQL</span>
-                    <span>Sybase</span>
-                    <span>MySQL</span>
-                    <span>MariaDB</span>
-                    <span>Vector DB (AlloyDB)</span>
-                </div>
+        <!-- 6. Certifications & Education -->
+        <section class="shell section-block" id="certifications" aria-labelledby="certs-heading">
+            <p class="eyebrow">+ VERIFIED CREDENTIALS</p>
+            <h2 class="section-heading" id="certs-heading">Certifications &amp; Education</h2>
+
+            <div class="badges-list">
+                <a href="https://www.credly.com/badges/03fb83b4-a9bb-4b6f-be5e-465e3edf1c02" target="_blank"
+                    rel="noopener noreferrer" class="badge-item">
+                    <img src="img/saa.png" alt="" width="24" height="24" loading="lazy">
+                    <span>AWS Solution Architect Associate</span>
+                </a>
+                <a href="https://learn.microsoft.com/api/credentials/share/en-us/BoBoHan-5176/9D735C7A7C4616E2?sharingId"
+                    target="_blank" rel="noopener noreferrer" class="badge-item">
+                    <img src="img/sc-200.png" alt="" width="24" height="24" loading="lazy">
+                    <span>Microsoft Security Operations Analyst</span>
+                </a>
+                <a href="https://www.credly.com/badges/f5706eeb-5085-489d-ba36-c2495076cd00" target="_blank"
+                    rel="noopener noreferrer" class="badge-item">
+                    <img src="img/ghf.png" alt="" width="24" height="24" loading="lazy">
+                    <span>GitHub Foundations</span>
+                </a>
+                <a href="https://www.credly.com/badges/78e5d283-f030-4706-afca-048042d92239/linked_in_profile"
+                    target="_blank" rel="noopener noreferrer" class="badge-item">
+                    <img src="img/ds.png" alt="" width="24" height="24" loading="lazy">
+                    <span>Docker Essentials</span>
+                </a>
+                <a href="https://www.skillfront.com/Badges/23769569287879" target="_blank" rel="noopener noreferrer"
+                    class="badge-item">
+                    <img src="img/isa_skillfront.png" alt="" width="24" height="24" loading="lazy">
+                    <span>ISO/IEC 27001 Information Security</span>
+                </a>
+                <a href="https://www.credly.com/badges/44fda99d-97e0-4d75-b62f-79af33dc582b/linked_in_profile"
+                    target="_blank" rel="noopener noreferrer" class="badge-item">
+                    <img src="img/k8s_fundamentals.png" alt="" width="24" height="24" loading="lazy">
+                    <span>Kubernetes Fundamentals (LFS258)</span>
+                </a>
+                <a href="https://engineer.kodekloud.com/certificate-verification/1fa842dd-4855-4b6c-94ee-01e6e6154f25"
+                    target="_blank" rel="noopener noreferrer" class="badge-item">
+                    <img src="img/100_devops.jpeg" alt="" width="24" height="24" loading="lazy">
+                    <span>100 Days of DevOps (Level 1)</span>
+                </a>
+                <a href="https://engineer.kodekloud.com/certificate-verification/26eee3c1-817c-4408-87bd-b44f546d366f"
+                    target="_blank" rel="noopener noreferrer" class="badge-item">
+                    <img src="img/kodekloud-docker.png" alt="" width="24" height="24" loading="lazy">
+                    <span>KodeKloud Docker (Level 1)</span>
+                </a>
+                <a href="https://engineer.kodekloud.com/certificate-verification/95ffdf94-0e62-46b3-b3b6-529361fff586"
+                    target="_blank" rel="noopener noreferrer" class="badge-item">
+                    <img src="img/kodekloud-ansible.png" alt="" width="24" height="24" loading="lazy">
+                    <span>KodeKloud Ansible (Level 1)</span>
+                </a>
+                <a href="https://www.credly.com/badges/3da0850e-69c1-4c43-969c-84e853dc760f/linked_in_profile"
+                    target="_blank" rel="noopener noreferrer" class="badge-item">
+                    <img src="img/cybersecurity.png" alt="" width="24" height="24" loading="lazy">
+                    <span>Cybersecurity Essentials (LFC108)</span>
+                </a>
+                <a href="https://www.credly.com/badges/17815586-6fd0-4946-addd-3886fb50d069" target="_blank"
+                    rel="noopener noreferrer" class="badge-item">
+                    <img src="img/scna.png" alt="" width="24" height="24" loading="lazy">
+                    <span>Scaling Cloud Native Applications</span>
+                </a>
+                <a href="https://www.credly.com/badges/63108f53-55d9-424e-b134-520d7c746cb9" target="_blank"
+                    rel="noopener noreferrer" class="badge-item">
+                    <img src="img/gitops.png" alt="" width="24" height="24" loading="lazy">
+                    <span>Introduction to GitOps</span>
+                </a>
+                <a href="https://www.credly.com/badges/23acabd3-6e97-446f-8c9f-7711f3f37957" target="_blank"
+                    rel="noopener noreferrer" class="badge-item">
+                    <img src="img/zt.png" alt="" width="24" height="24" loading="lazy">
+                    <span>Introduction to Zero Trust</span>
+                </a>
             </div>
 
-            <div class="tech-category">
-                <h4>DevOps & Automation</h4>
-                <div class="tags">
-                    <span>Ansible</span>
-                    <span>Terraform (IaC)</span>
-                    <span>Docker (Containerization)</span>
-                    <span>Git (VCS)</span>
-                    <span>GitHub Actions</span>
-                    <span>CI/CD (GitLab/CircleCI)</span>
-                    <span>Jenkins</span>
-                    <span>SonarQube</span>
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <div class="edu-date">2010 &ndash; 2012</div>
+                    <div class="edu-title">Dip in Network Engineering</div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-date">2006 &ndash; 2008</div>
+                    <div class="edu-title">B.Sc (Zoology)</div>
                 </div>
             </div>
+        </section>
 
-            <div class="tech-category">
-                <h4>Programming</h4>
-                <div class="tags">
-                    <span>Bash</span>
-                    <span>YAML</span>
-                    <span>JSON</span>
-                    <span>Python</span>
+        <!-- 7. Contact Section -->
+        <section class="shell section-block" id="contact" aria-labelledby="contact-heading">
+            <div class="split-grid">
+                <div class="wireframe-card reveal-target">
+                    <svg class="wireframe-svg" viewBox="0 0 320 220" fill="none" aria-hidden="true">
+                        <rect x="44" y="48" width="232" height="132" rx="10" stroke="var(--color-border)"
+                            stroke-width="1.2"></rect>
+                        <polyline points="44,54 160,132 276,54" stroke="var(--color-accent)" stroke-width="1.4"
+                            stroke-dasharray="4 4"></polyline>
+                        <line x1="44" y1="176" x2="120" y2="112" stroke="var(--color-border)"></line>
+                        <line x1="276" y1="176" x2="200" y2="112" stroke="var(--color-border)"></line>
+                        <circle cx="160" cy="132" r="4" fill="var(--color-accent)"></circle>
+                        <text x="18" y="26" fill="var(--color-subtle)" font-family="Geist Mono, monospace"
+                            font-size="10">DISPATCH
+                            // DIRECT</text>
+                    </svg>
                 </div>
-            </div>
 
-            <div class="tech-category">
-                <h4>AI-Assisted Operations</h4>
-                <div class="tags">
-                    <span>Model Context Protocol (MCP)</span>
-                    <span>Autonomous Agents</span>
-                    <span>Multi Agent Orchestration</span>
-                    <span>n8n Workflow Automation</span>
-                    <span>LLM Integration</span>
-                    <span>Prompt Engineering</span>
-                    <span>Self-Healing Infrastructure</span>
-                    <span>Agentic Workflows</span>
-                    <span>AI Infrastructure Analysis</span>
-                    <span>Workflow Optimization</span>
-                </div>
-            </div>
+                <div class="reveal-target">
+                    <p class="eyebrow">+ CONTACT</p>
+                    <h2 class="section-heading" id="contact-heading">Have something in mind?</h2>
+                    <p class="section-lead">
+                        Open to Cloud, Linux Infrastructure, and System / Platform Engineering roles and remote
+                        collaborations.
+                    </p>
 
-            <div class="tech-category">
-                <h4>Management & Soft Skills</h4>
-                <div class="tags">
-                    <span>ITSM</span>
-                    <span>ITIL</span>
-                    <span>SCRUM (Agile)</span>
-                    <span>Problem-Solving</span>
-                    <span>Adaptability</span>
-                    <span>Self-Learning</span>
-                    <span>Time Management</span>
-                    <span>Debugging</span>
-                    <span>Collaboration</span>
+                    <div class="contact-person">
+                        <span class="avatar-monogram" aria-hidden="true">BH</span>
+                        <div>
+                            <div class="contact-person-name">Bo Bo Han</div>
+                            <div class="contact-person-role">Cloud &amp; Senior System Engineer</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a class="btn btn-primary" href="mailto:bobohan1989@gmail.com">
+                            <span aria-hidden="true">&rarr;</span> Get in touch
+                        </a>
+                        <a class="btn btn-secondary" href="https://www.linkedin.com/in/bbhan/" target="_blank"
+                            rel="noopener noreferrer">
+                            <span aria-hidden="true">&rarr;</span> LinkedIn &#8599;
+                        </a>
+                        <a class="btn btn-secondary" href="https://github.com/bobohan777" target="_blank"
+                            rel="noopener noreferrer">
+                            <span aria-hidden="true">&rarr;</span> GitHub &#8599;
+                        </a>
+                        <a class="btn btn-secondary" href="https://medium.com/@bobohan1989" target="_blank"
+                            rel="noopener noreferrer">
+                            <span aria-hidden="true">&rarr;</span> Medium &#8599;
+                        </a>
+                    </div>
+
+                    <p class="contact-email-line">
+                        or email <a href="mailto:bobohan1989@gmail.com">bobohan1989@gmail.com</a> &middot; <a
+                            href="resume.html">request full CV</a>
+                    </p>
                 </div>
             </div>
+        </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <span>BO BO HAN</span>
+            <a href="mailto:bobohan1989@gmail.com">BOBOHAN1989@GMAIL.COM</a>
+            <span>&copy; 2026</span>
         </div>
-    </section>
-
-    <!-- Projects -->
-    <section>
-        <h3 class="section-title">Projects</h3>
-        <div class="projects-grid">
-            <a href="https://sideways-quesadilla-2e7.notion.site/autonomous-AWS-SysAdmin-Agent-AI-MCP-2f498079e42f80a4b9fdec93f3338893?source=copy_link"
-                target="_blank" class="project-card">
-                <div class="project-title"><i class="fa-solid fa-robot"></i> Autonomous AWS SysAdmin Agent (AI/MCP)
-                </div>
-                <p class="project-desc">Designed a secure "Agentic" control plane using AWS Fargate, Terraform, and
-                    Model Context Protocol (MCP). Built headless AI agent for autonomous server diagnostics and
-                    remediation.</p>
-            </a>
-            <a href="https://sideways-quesadilla-2e7.notion.site/High-Availability-Web-App-on-AWS-ECS-Terraform-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
-                target="_blank" class="project-card">
-                <div class="project-title"><i class="fa-solid fa-cloud"></i> High-Availability Web App on AWS ECS
-                </div>
-                <p class="project-desc">Provisioned resilient infrastructure using Terraform, deploying Dockerized
-                    app on AWS ECS Fargate with ALB, strict IAM policies, and automated GitHub Actions pipeline.</p>
-            </a>
-            <a href="https://sideways-quesadilla-2e7.notion.site/AWS-Cost-Saver-Bot-The-Waste-Hunter-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
-                target="_blank" class="project-card">
-                <div class="project-title"><i class="fa-solid fa-dollar-sign"></i> AWS Cost Saver Bot</div>
-                <p class="project-desc">Developed serverless bot using Python (boto3) and Lambda to analyze daily
-                    AWS spend, detect anomalies, and send real-time cost reports via SNS and Telegram API.</p>
-            </a>
-            <a href="https://sideways-quesadilla-2e7.notion.site/Production-Grade-EKS-Cluster-Architecture-2f498079e42f80929e5dce6adf52f63e?source=copy_link"
-                target="_blank" class="project-card">
-                <div class="project-title"><i class="fa-solid fa-dharmachakra"></i> Production-Grade EKS Cluster
-                </div>
-                <p class="project-desc">Architected highly available Kubernetes cluster on AWS EKS using Terraform,
-                    with VPC networking, IAM security, automated pipelines, and OIDC providers for secure pod
-                    identity.</p>
-            </a>
-            <a href="https://github.com/bobohan777/Frontend-ToDo-App_Slack-Alerts-for-S3-Bucket-Changes" target="_blank"
-                class="project-card">
-                <div class="project-title"><i class="fa-brands fa-github"></i> Frontend ToDo App & Slack Alerts
-                </div>
-                <p class="project-desc">Deploying a frontend Todo application using AWS CloudFront and S3, with
-                    real-time Slack alerts for bucket changes.</p>
-            </a>
-            <a href="https://github.com/bobohan777/Setup-WordPress-on-EC2.git" target="_blank" class="project-card">
-                <div class="project-title"><i class="fa-brands fa-github"></i> WordPress on EC2</div>
-                <p class="project-desc">Deployed a WordPress site on AWS EC2 with automated setup.</p>
-            </a>
-            <a href="https://github.com/bobohan777/Create-Continuous-Delivery-Pipeline.git" target="_blank"
-                class="project-card">
-                <div class="project-title"><i class="fa-brands fa-github"></i> CI/CD Pipeline</div>
-                <p class="project-desc">Implemented a CI/CD pipeline using GitHub Actions and AWS.</p>
-            </a>
-        </div>
-    </section>
-
-    <!-- Certifications & Badges -->
-    <section>
-        <h3 class="section-title">Certifications & Badges</h3>
-        <div class="badges-list">
-            <a href="https://www.credly.com/badges/03fb83b4-a9bb-4b6f-be5e-465e3edf1c02" target="_blank"
-                class="badge-item">
-                <img src="img/saa.png" alt="AWS Certified" loading="lazy">
-                AWS Solution Architect Associate
-            </a>
-            <a href="https://learn.microsoft.com/api/credentials/share/en-us/BoBoHan-5176/9D735C7A7C4616E2?sharingId"
-                target="_blank" class="badge-item">
-                <img src="img/sc-200.png" alt="Microsoft Certified" loading="lazy">
-                Microsoft Security Operations Analyst
-            </a>
-            <a href="https://www.credly.com/badges/f5706eeb-5085-489d-ba36-c2495076cd00" target="_blank"
-                class="badge-item">
-                <img src="img/ghf.png" alt="GitHub Certified" loading="lazy">
-                GitHub Foundations
-            </a>
-            <a href="https://www.credly.com/badges/78e5d283-f030-4706-afca-048042d92239/linked_in_profile"
-                target="_blank" class="badge-item">
-                <img src="img/ds.png" alt="Docker Essentials" loading="lazy">
-                Docker Essentials
-            </a>
-            <a href="https://www.skillfront.com/Badges/23769569287879" target="_blank" class="badge-item">
-                <img src="img/isa_skillfront.png" alt="ISO 27001" loading="lazy">
-                ISO/IEC 27001 Information Security
-            </a>
-            <a href="https://www.credly.com/badges/44fda99d-97e0-4d75-b62f-79af33dc582b/linked_in_profile"
-                target="_blank" class="badge-item">
-                <img src="img/k8s_fundamentals.png" alt="Kubernetes" loading="lazy">
-                Kubernetes Fundamentals (LFS258)
-            </a>
-            <a href="https://engineer.kodekloud.com/certificate-verification/1fa842dd-4855-4b6c-94ee-01e6e6154f25"
-                target="_blank" class="badge-item">
-                <img src="img/100_devops.jpeg" alt="KodeKloud" loading="lazy">
-                100 Days of DevOps (Level 1)
-            </a>
-            <a href="https://engineer.kodekloud.com/certificate-verification/26eee3c1-817c-4408-87bd-b44f546d366f"
-                target="_blank" class="badge-item">
-                <img src="img/kodekloud-docker.png" alt="KodeKloud Docker" loading="lazy">
-                KodeKloud Docker (Level 1)
-            </a>
-            <a href="https://engineer.kodekloud.com/certificate-verification/95ffdf94-0e62-46b3-b3b6-529361fff586"
-                target="_blank" class="badge-item">
-                <img src="img/kodekloud-ansible.png" alt="KodeKloud Ansible" loading="lazy">
-                KodeKloud Ansible (Level 1)
-            </a>
-            <a href="https://www.credly.com/badges/3da0850e-69c1-4c43-969c-84e853dc760f/linked_in_profile"
-                target="_blank" class="badge-item">
-                <img src="img/cybersecurity.png" alt="Cybersecurity" loading="lazy">
-                Cybersecurity Essentials (LFC108)
-            </a>
-            <a href="https://www.credly.com/badges/17815586-6fd0-4946-addd-3886fb50d069" target="_blank"
-                class="badge-item">
-                <img src="img/scna.png" alt="KEDA" loading="lazy">
-                Scaling Cloud Native Applications
-            </a>
-            <a href="https://www.credly.com/badges/63108f53-55d9-424e-b134-520d7c746cb9" target="_blank"
-                class="badge-item">
-                <img src="img/gitops.png" alt="GitOps" loading="lazy">
-                Introduction to GitOps
-            </a>
-            <a href="https://www.credly.com/badges/23acabd3-6e97-446f-8c9f-7711f3f37957" target="_blank"
-                class="badge-item">
-                <img src="img/zt.png" alt="Zero Trust" loading="lazy">
-                Introduction to Zero Trust
-            </a>
-        </div>
-    </section>
-
-    <!-- Education -->
-    <section>
-        <h3 class="section-title">Education</h3>
-        <div class="timeline-item">
-            <div class="timeline-date">2010 - 2012</div>
-            <div class="timeline-title">Dip in Network Engineering</div>
-        </div>
-        <div class="timeline-item">
-            <div class="timeline-date">2006 - 2008</div>
-            <div class="timeline-title">B.Sc (Zoology)</div>
-        </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Bo Bo Han. All rights reserved.</p>
     </footer>
-    </div>
-    <!-- Hacker Terminal -->
-    <div id="terminal-container" class="minimized">
+
+    <!-- Floating Back to Top -->
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+        <span aria-hidden="true">&uarr;</span>
+    </button>
+
+    <!-- Terminal Footer Widget -->
+    <div id="terminal-container" class="minimized" role="region" aria-label="Interactive portfolio terminal">
         <div id="terminal-header">
             <span id="terminal-title">Terminal</span>
             <div class="terminal-controls">
-                <button id="terminal-toggle" class="t-btn t-min" title="Minimize/Expand"></button>
-                <button id="terminal-close" class="t-btn t-close" title="Close"></button>
+                <button id="terminal-toggle" class="t-btn t-min" type="button"
+                    aria-label="Minimize or expand terminal"></button>
+                <button id="terminal-close" class="t-btn t-close" type="button" aria-label="Close terminal"></button>
             </div>
         </div>
         <div id="terminal-body">
             <div id="terminal-output"></div>
             <div class="prompt-line">
                 <span class="prompt">guest@bobohan:~$</span>
+                <label class="skip-link" for="terminal-input">Terminal command</label>
                 <input type="text" id="terminal-input" autocomplete="off" spellcheck="false">
             </div>
         </div>
@@ -513,7 +1164,6 @@
     <script src="js/script.js"></script>
     <script src="js/terminal.js"></script>
     <script src="js/holographic-cards.js"></script>
-    <script src="js/neural-network.js"></script>
 </body>
 
 </html>

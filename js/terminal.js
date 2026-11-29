@@ -14,11 +14,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const knowledgeBase = [
         {
             pattern: /(who\s*(are|is)\s*(you|bobo|he))|whoami/i,
-            response: "I am Bo Bo Han (Agent-001), a Cloud & System Engineer specializing in autonomous infrastructure, AWS, and Kubernetes. My core function is building resilient, self-healing platforms."
+            response: "I am Bo Bo Han, a Cloud & System Engineer focused on Linux infrastructure, AWS, containerization, and practical automation."
         },
         {
             pattern: /skill|stick|tech|stack/i,
-            response: "CORE: AWS, Kubernetes, Docker, Linux (RedHat/Ubuntu)<br>IaC: Terraform, Ansible<br>CI/CD: GitHub Actions, Jenkins<br>MONITORING: Prometheus, Grafana, CloudWatch<br>AGENTIC: MCP, n8n, LLM Integration"
+            response: "CORE: Linux (RedHat/Ubuntu/SUSE), AWS, Docker, Kubernetes<br>IaC & CI/CD: Terraform, Ansible, GitHub Actions, GitLab CI<br>MONITORING: Prometheus, Grafana, CloudWatch, Zabbix<br>SCRIPTING & AI OPS: Python, Bash, MCP, n8n"
         },
         {
             pattern: /contact|email|reach/i,
@@ -30,15 +30,15 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             pattern: /help|menu|commands/i,
-            response: "Available directives:<br>- <span class='cmd'>whoami</span>: Identity verification<br>- <span class='cmd'>skills</span>: Technical capabilities<br>- <span class='cmd'>status</span>: System status<br>- <span class='cmd'>projects</span>: Mission log"
+            response: "Available directives:<br>- <span class='cmd'>whoami</span>: Identity & focus<br>- <span class='cmd'>skills</span>: Technical capabilities<br>- <span class='cmd'>status</span>: System status<br>- <span class='cmd'>projects</span>: Featured projects"
         },
         {
             pattern: /status|health/i,
-            response: "SYSTEM ONLINE. Uptime: 99.99%. All nodes operational. No active threats detected."
+            response: "SYSTEM ONLINE. Monitoring active. All core services operational."
         },
         {
             pattern: /project|work/i,
-            response: "Top Secret Missions:<br>1. Autonomous AWS SysAdmin Agent<br>2. Production-Grade EKS Cluster<br>3. High-Availability Web App (ECS)"
+            response: "Featured Projects:<br>1. Autonomous AWS SysAdmin Agent (Experimental)<br>2. High-Availability Web App (AWS ECS)<br>3. AWS Cost Saver Bot (Lambda/Python)<br>4. Production-Grade EKS Cluster"
         }
     ];
 
@@ -158,9 +158,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Initial Greeting & Background Agent Logs
     setTimeout(() => {
-        addToOutput("[SYSTEM_INIT]... Booting Agent Interface.");
-        addToOutput("Welcome. I am the autonomous assistant for Bo Bo Han.");
-        addToOutput("Type <span class='cmd'>help</span> to interrogate the database.");
+        addToOutput("[SYSTEM_INIT]... Terminal ready.");
+        addToOutput("Welcome. Interactive portfolio terminal for Bo Bo Han.");
+        addToOutput("Type <span class='cmd'>help</span> to explore available commands.");
     }, 500);
 
     // Random Background Logs (Stream) - DISABLED per user feedback
